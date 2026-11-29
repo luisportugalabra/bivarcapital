@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 04:38 UTC",
+  "updated": "2026-11-29 03:36 UTC",
   "strategies": {
     "discretionary": {
       "positions": [
@@ -153,8 +153,8 @@
         {
           "ticker": "WISE",
           "qty": 1000.0,
-          "price": 11.8,
-          "mkt_value": 11796.63,
+          "price": 11.79,
+          "mkt_value": 11788.9,
           "weight": 1.2
         },
         {
@@ -172,7 +172,7 @@
           "weight": 0.8
         }
       ],
-      "total_value": 996694.48,
+      "total_value": 996686.75,
       "n_positions": 24,
       "ytd_2026": 5.9
     },
@@ -421,6 +421,10 @@
   },
   "activity": [
     {
+      "date": "Nov 29",
+      "text": "Prices updated from market close"
+    },
+    {
       "date": "Nov 28",
       "text": "Prices updated from market close"
     },
@@ -434,10 +438,6 @@
     },
     {
       "date": "Nov 25",
-      "text": "Prices updated from market close"
-    },
-    {
-      "date": "Nov 24",
       "text": "Prices updated from market close"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-11-02",
-  "updated": "2026-11-28 04:38 UTC",
+  "updated": "2026-11-29 03:36 UTC",
   "holdings": [
     {
       "ticker": "SNDK",
@@ -233,7 +233,7 @@
       "month": "Nov 2026 (MTD)",
       "is_current": true,
       "start": "2026-11-02",
-      "end": "2026-11-28",
+      "end": "2026-11-29",
       "tickers": [
         "SNDK",
         "MU",
