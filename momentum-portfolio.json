@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-11 15:42 UTC",
+  "updated": "2026-12-11 15:46 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -8,8 +8,8 @@
       "sector": "Consumer Durables",
       "entry_date": "2026-12-10",
       "entry_price": 246.83,
-      "current_price": 240.57,
-      "return_pct": -2.54,
+      "current_price": 241.31,
+      "return_pct": -2.24,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -18,8 +18,8 @@
       "sector": "Technology Services",
       "entry_date": "2026-11-02",
       "entry_price": 184.87,
-      "current_price": 195.06,
-      "return_pct": 5.51,
+      "current_price": 196.52,
+      "return_pct": 6.3,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -28,8 +28,8 @@
       "sector": "Commercial Services",
       "entry_date": "2026-12-10",
       "entry_price": 327.65,
-      "current_price": 328.13,
-      "return_pct": 0.15,
+      "current_price": 328.47,
+      "return_pct": 0.25,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -38,8 +38,8 @@
       "sector": "Health Technology",
       "entry_date": "2026-12-10",
       "entry_price": 67.52,
-      "current_price": 67.58,
-      "return_pct": 0.09,
+      "current_price": 67.47,
+      "return_pct": -0.07,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -48,8 +48,8 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-01-02",
       "entry_price": 34.41,
-      "current_price": 85.33,
-      "return_pct": 147.98,
+      "current_price": 85.91,
+      "return_pct": 149.67,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -58,8 +58,8 @@
       "sector": "Technology Services",
       "entry_date": "2026-12-10",
       "entry_price": 439.12,
-      "current_price": 444.92,
-      "return_pct": 1.32,
+      "current_price": 448.71,
+      "return_pct": 2.18,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -68,13 +68,13 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-05-01",
       "entry_price": 542.13,
-      "current_price": 743.33,
-      "return_pct": 37.11,
+      "current_price": 748.24,
+      "return_pct": 38.02,
       "entry_price_split_checked": "2026-12-11"
     }
   ],
   "pending_signal": null,
-  "ytd_2026": 99.11,
+  "ytd_2026": 99.56,
   "monthly_breakdown": [
     {
       "month": "Jan 2026",
@@ -266,7 +266,7 @@
         "PANW",
         "MU"
       ],
-      "return_pct": 0.63
+      "return_pct": 0.86
     }
   ]
 }

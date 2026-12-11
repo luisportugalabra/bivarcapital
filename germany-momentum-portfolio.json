@@ -1,7 +1,7 @@
 {
   "last_rebalance": "2026-12-10",
   "updated": "2026-12-11",
-  "ytd_2026": 2.11,
+  "ytd_2026": 2.18,
   "regime": "momentum",
   "currency": "EUR",
   "dax": 25605.1,
@@ -12,9 +12,9 @@
       "name": "SINGULUS TECHNOLOGIES AG",
       "entry_date": "2026-09-01",
       "entry_price": 7.98,
-      "current_price": 39.8,
+      "current_price": 40.0,
       "weight": 0.1,
-      "return_pct": 398.75,
+      "return_pct": 401.25,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -82,9 +82,9 @@
       "name": "Bayer AG",
       "entry_date": "2026-11-02",
       "entry_price": 50.02,
-      "current_price": 52.86,
+      "current_price": 52.98,
       "weight": 0.1,
-      "return_pct": 5.68,
+      "return_pct": 5.92,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -482,7 +482,7 @@
         "OHB": 0.1,
         "MLP": 0.1
       },
-      "return_pct": -0.61,
+      "return_pct": -0.54,
       "config_version": "v3-2026-08-26-de-only"
     }
   ],
