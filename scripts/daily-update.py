@@ -191,6 +191,7 @@ if os.path.exists(mom_path):
             except Exception:
                 pass
 
+        from split_adjust import split_adjusted_entry
         for h in mom['holdings']:
             tk = h['ticker']
             cp = tv_prices.get(tk) or yf_prices.get(tk)
@@ -198,6 +199,8 @@ if os.path.exists(mom_path):
                 h['current_price'] = round(cp, 2)
                 ep = h.get('entry_price')
                 if ep:
+                    ep = split_adjusted_entry(yf.Ticker(tk), h.get('entry_date'), ep)
+                    h['entry_price'] = round(ep, 2)
                     h['return_pct'] = round((cp / ep - 1) * 100, 2)
         mom['updated'] = now
         with open(mom_path, 'w') as f:
@@ -214,6 +217,7 @@ if os.path.exists(uk_path):
         try:
             yf_tickers = [t + '.L' for t in uk_tickers]
             uk_dl = yf.download(yf_tickers, period='1d', progress=False, auto_adjust=False)
+            from split_adjust import split_adjusted_entry
             for h in uk['holdings']:
                 yt = h['ticker'] + '.L'
                 try:
@@ -224,6 +228,8 @@ if os.path.exists(uk_path):
                     h['current_price'] = round(cp, 1)
                     ep = h.get('entry_price')
                     if ep:
+                        ep = split_adjusted_entry(yf.Ticker(yt), h.get('entry_date'), ep)
+                        h['entry_price'] = round(ep, 1)
                         h['return_pct'] = round((cp / ep - 1) * 100, 2)
                 except Exception:
                     pass

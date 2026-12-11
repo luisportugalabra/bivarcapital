@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-11 15:16 UTC",
+  "updated": "2026-12-11 15:30 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -43,9 +43,9 @@
       "name": "Sandisk Corporation",
       "sector": "Electronic Technology",
       "entry_date": "2026-01-02",
-      "entry_price": 275.24,
+      "entry_price": 34.4,
       "current_price": 82.77,
-      "return_pct": -69.93
+      "return_pct": 140.58
     },
     {
       "ticker": "PANW",

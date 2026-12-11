@@ -128,6 +128,7 @@ else:
     ytd_2026 = None
 print(f"\nYTD 2026: {ytd_2026}")
 
+from split_adjust import split_adjusted_entry
 holdings = []
 for h in portfolio.get('holdings', []):
     h = h.copy()
@@ -137,6 +138,8 @@ for h in portfolio.get('holdings', []):
     if cp:
         h['current_price'] = round(cp, 4)
     if ep and h.get('current_price'):
+        ep = split_adjusted_entry(yf.Ticker(tk + '.DE'), h.get('entry_date'), ep)
+        h['entry_price'] = round(ep, 4)
         h['return_pct'] = round((h['current_price'] / ep - 1) * 100, 2)
     holdings.append(h)
 
