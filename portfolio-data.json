@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-11 15:46 UTC",
+  "updated": "2026-12-11 15:49 UTC",
   "strategies": {
     "discretionary": {
       "positions": [
         {
           "ticker": "BRK-B",
           "qty": 312.0,
-          "price": 564.07,
-          "mkt_value": 175989.71,
+          "price": 563.75,
+          "mkt_value": 175890.0,
           "weight": 17.9
         },
         {
           "ticker": "JD",
           "qty": 3875.0,
-          "price": 27.25,
-          "mkt_value": 105613.12,
+          "price": 27.24,
+          "mkt_value": 105535.63,
           "weight": 10.7
         },
         {
           "ticker": "META",
           "qty": 133.0,
-          "price": 676.32,
-          "mkt_value": 89949.9,
+          "price": 676.22,
+          "mkt_value": 89937.26,
           "weight": 9.1
         },
         {
           "ticker": "AMZN",
           "qty": 305.0,
-          "price": 254.86,
-          "mkt_value": 77732.3,
+          "price": 254.88,
+          "mkt_value": 77738.43,
           "weight": 7.9
         },
         {
           "ticker": "MSFT",
           "qty": 156.0,
-          "price": 440.61,
-          "mkt_value": 68734.38,
+          "price": 440.98,
+          "mkt_value": 68792.77,
           "weight": 7.0
         },
         {
           "ticker": "CLNX",
           "qty": 1869.0,
           "price": 28.0,
-          "mkt_value": 52331.19,
+          "mkt_value": 52336.84,
           "weight": 5.3
         },
         {
           "ticker": "V",
           "qty": 100.0,
-          "price": 433.58,
-          "mkt_value": 43358.4,
+          "price": 433.26,
+          "mkt_value": 43325.62,
           "weight": 4.4
         },
         {
           "ticker": "AMD",
           "qty": 100.0,
-          "price": 412.94,
-          "mkt_value": 41294.0,
+          "price": 413.13,
+          "mkt_value": 41313.0,
           "weight": 4.2
         },
         {
@@ -69,85 +69,85 @@
         {
           "ticker": "SE",
           "qty": 452.0,
-          "price": 74.68,
-          "mkt_value": 33755.36,
+          "price": 74.71,
+          "mkt_value": 33766.66,
           "weight": 3.4
         },
         {
           "ticker": "PRX",
           "qty": 910.0,
           "price": 34.68,
-          "mkt_value": 31557.4,
+          "mkt_value": 31555.9,
           "weight": 3.2
         },
         {
           "ticker": "MELI",
           "qty": 21.0,
-          "price": 1471.53,
-          "mkt_value": 30902.13,
+          "price": 1470.26,
+          "mkt_value": 30875.36,
           "weight": 3.1
         },
         {
           "ticker": "GOOGL",
           "qty": 112.0,
-          "price": 266.48,
-          "mkt_value": 29845.76,
+          "price": 266.3,
+          "mkt_value": 29825.91,
           "weight": 3.0
         },
         {
           "ticker": "NOMD",
           "qty": 2100.0,
-          "price": 11.94,
-          "mkt_value": 25074.0,
+          "price": 11.92,
+          "mkt_value": 25032.0,
           "weight": 2.5
         },
         {
           "ticker": "JD",
           "qty": 741.0,
-          "price": 27.25,
-          "mkt_value": 20195.95,
+          "price": 27.24,
+          "mkt_value": 20181.14,
           "weight": 2.1
         },
         {
           "ticker": "FISV",
           "qty": 370.0,
-          "price": 48.47,
-          "mkt_value": 17933.9,
+          "price": 48.42,
+          "mkt_value": 17915.4,
           "weight": 1.8
         },
         {
           "ticker": "ACN",
           "qty": 75.0,
-          "price": 236.38,
-          "mkt_value": 17728.5,
+          "price": 236.15,
+          "mkt_value": 17711.25,
           "weight": 1.8
         },
         {
           "ticker": "MA",
           "qty": 20.0,
-          "price": 665.37,
-          "mkt_value": 13307.4,
+          "price": 665.31,
+          "mkt_value": 13306.2,
           "weight": 1.4
         },
         {
           "ticker": "BABA",
           "qty": 150.0,
-          "price": 87.6,
-          "mkt_value": 13139.64,
+          "price": 87.59,
+          "mkt_value": 13138.52,
           "weight": 1.3
         },
         {
           "ticker": "NVO",
           "qty": 300.0,
-          "price": 41.15,
-          "mkt_value": 12346.5,
+          "price": 41.17,
+          "mkt_value": 12349.5,
           "weight": 1.3
         },
         {
           "ticker": "WISE",
           "qty": 1000.0,
-          "price": 11.7,
-          "mkt_value": 11696.39,
+          "price": 11.73,
+          "mkt_value": 11728.65,
           "weight": 1.2
         },
         {
@@ -160,19 +160,19 @@
         {
           "ticker": "SFM",
           "qty": 200.0,
-          "price": 51.22,
-          "mkt_value": 10243.0,
+          "price": 51.27,
+          "mkt_value": 10254.0,
           "weight": 1.0
         },
         {
           "ticker": "CHTR",
           "qty": 50.0,
-          "price": 180.92,
-          "mkt_value": 9046.0,
+          "price": 180.89,
+          "mkt_value": 9044.5,
           "weight": 0.9
         }
       ],
-      "total_value": 983652.07,
+      "total_value": 983431.68,
       "n_positions": 24,
       "ytd_2026": 4.5
     },
@@ -181,50 +181,50 @@
         {
           "ticker": "SM",
           "qty": 481.6,
-          "price": 27.91,
-          "mkt_value": 13441.46,
+          "price": 27.81,
+          "mkt_value": 13393.3,
           "weight": 14.0
         },
         {
           "ticker": "HOG",
           "qty": 277.0,
-          "price": 30.27,
-          "mkt_value": 8384.79,
+          "price": 30.15,
+          "mkt_value": 8351.55,
           "weight": 8.7
         },
         {
           "ticker": "PVH",
           "qty": 81.0,
-          "price": 96.74,
-          "mkt_value": 7835.94,
+          "price": 96.84,
+          "mkt_value": 7844.04,
           "weight": 8.2
         },
         {
           "ticker": "ACCO",
           "qty": 1492.0,
           "price": 5.09,
-          "mkt_value": 7586.82,
+          "mkt_value": 7601.74,
           "weight": 7.9
         },
         {
           "ticker": "APA",
           "qty": 181.0,
-          "price": 40.33,
-          "mkt_value": 7299.73,
+          "price": 40.21,
+          "mkt_value": 7278.01,
           "weight": 7.6
         },
         {
           "ticker": "AMCX",
           "qty": 696.0,
           "price": 9.45,
-          "mkt_value": 6575.95,
+          "mkt_value": 6577.2,
           "weight": 6.9
         },
         {
           "ticker": "GPK",
           "qty": 506.0,
           "price": 11.06,
-          "mkt_value": 5598.89,
+          "mkt_value": 5593.83,
           "weight": 5.8
         },
         {
@@ -237,22 +237,22 @@
         {
           "ticker": "WNC",
           "qty": 510.0,
-          "price": 10.56,
-          "mkt_value": 5385.6,
-          "weight": 5.6
+          "price": 10.61,
+          "mkt_value": 5413.65,
+          "weight": 5.7
         },
         {
           "ticker": "CMCSA",
           "qty": 181.0,
-          "price": 26.7,
-          "mkt_value": 4832.7,
+          "price": 26.68,
+          "mkt_value": 4829.1,
           "weight": 5.0
         },
         {
           "ticker": "DXC",
           "qty": 330.0,
-          "price": 14.3,
-          "mkt_value": 4719.0,
+          "price": 14.27,
+          "mkt_value": 4709.1,
           "weight": 4.9
         },
         {
@@ -273,14 +273,14 @@
           "ticker": "NUS",
           "qty": 690.0,
           "price": 5.19,
-          "mkt_value": 3581.31,
+          "mkt_value": 3581.1,
           "weight": 3.7
         },
         {
           "ticker": "ANGI",
           "qty": 675.0,
-          "price": 5.07,
-          "mkt_value": 3425.62,
+          "price": 5.1,
+          "mkt_value": 3442.5,
           "weight": 3.6
         },
         {
@@ -294,50 +294,50 @@
           "ticker": "SSTK",
           "qty": 304.0,
           "price": 2.05,
-          "mkt_value": 621.68,
-          "weight": 0.6
+          "mkt_value": 623.2,
+          "weight": 0.7
         },
         {
           "ticker": "VSNT",
           "qty": 14.0,
-          "price": 38.03,
-          "mkt_value": 532.42,
+          "price": 37.97,
+          "mkt_value": 531.58,
           "weight": 0.6
         }
       ],
-      "total_value": 95832.91,
+      "total_value": 95780.9,
       "n_positions": 18,
-      "ytd_2026": 7.8
+      "ytd_2026": 7.7
     },
     "vc2trend": {
       "positions": [
         {
           "ticker": "DINO",
           "qty": 87.0,
-          "price": 82.02,
-          "mkt_value": 7135.74,
-          "weight": 18.8
+          "price": 81.79,
+          "mkt_value": 7115.3,
+          "weight": 18.7
         },
         {
           "ticker": "GM",
           "qty": 62.0,
-          "price": 84.71,
-          "mkt_value": 5252.33,
+          "price": 84.39,
+          "mkt_value": 5232.18,
           "weight": 13.8
         },
         {
           "ticker": "EIX",
           "qty": 77.0,
-          "price": 62.04,
-          "mkt_value": 4777.08,
+          "price": 62.0,
+          "mkt_value": 4774.0,
           "weight": 12.6
         },
         {
           "ticker": "EBF",
           "qty": 242.0,
-          "price": 18.87,
-          "mkt_value": 4566.93,
-          "weight": 12.0
+          "price": 18.91,
+          "mkt_value": 4576.22,
+          "weight": 12.1
         },
         {
           "ticker": "M",
@@ -356,8 +356,8 @@
         {
           "ticker": "UHS",
           "qty": 23.0,
-          "price": 179.04,
-          "mkt_value": 4117.92,
+          "price": 178.91,
+          "mkt_value": 4115.04,
           "weight": 10.8
         },
         {
@@ -370,14 +370,14 @@
         {
           "ticker": "SENEA",
           "qty": 42.0,
-          "price": 35.3,
-          "mkt_value": 1482.6,
+          "price": 35.4,
+          "mkt_value": 1486.8,
           "weight": 3.9
         }
       ],
-      "total_value": 37992.65,
+      "total_value": 37959.59,
       "n_positions": 9,
-      "ytd_2026": -15.2
+      "ytd_2026": -15.3
     }
   },
   "returns": {
@@ -387,11 +387,11 @@
     },
     "vc2": {
       "2025": 23.1,
-      "2026_ytd": 7.8
+      "2026_ytd": 7.7
     },
     "vc2trend": {
       "2025": 24.0,
-      "2026_ytd": -15.2
+      "2026_ytd": -15.3
     }
   },
   "sp500_returns": {

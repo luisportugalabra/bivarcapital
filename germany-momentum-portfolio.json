@@ -1,7 +1,7 @@
 {
   "last_rebalance": "2026-12-10",
   "updated": "2026-12-11",
-  "ytd_2026": 2.18,
+  "ytd_2026": 2.19,
   "regime": "momentum",
   "currency": "EUR",
   "dax": 25605.1,
@@ -12,9 +12,9 @@
       "name": "SINGULUS TECHNOLOGIES AG",
       "entry_date": "2026-09-01",
       "entry_price": 7.98,
-      "current_price": 40.0,
+      "current_price": 39.8,
       "weight": 0.1,
-      "return_pct": 401.25,
+      "return_pct": 398.75,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -62,9 +62,9 @@
       "name": "Jenoptik AG",
       "entry_date": "2026-09-01",
       "entry_price": 39.0,
-      "current_price": 35.2,
+      "current_price": 35.3,
       "weight": 0.1,
-      "return_pct": -9.74,
+      "return_pct": -9.49,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -82,9 +82,9 @@
       "name": "Bayer AG",
       "entry_date": "2026-11-02",
       "entry_price": 50.02,
-      "current_price": 52.98,
+      "current_price": 53.0,
       "weight": 0.1,
-      "return_pct": 5.92,
+      "return_pct": 5.96,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -92,9 +92,9 @@
       "name": "OHB SE",
       "entry_date": "2026-11-02",
       "entry_price": 217.0,
-      "current_price": 208.5,
+      "current_price": 209.0,
       "weight": 0.1,
-      "return_pct": -3.92,
+      "return_pct": -3.69,
       "entry_price_split_checked": "2026-12-11"
     },
     {
@@ -482,7 +482,7 @@
         "OHB": 0.1,
         "MLP": 0.1
       },
-      "return_pct": -0.54,
+      "return_pct": -0.53,
       "config_version": "v3-2026-08-26-de-only"
     }
   ],
