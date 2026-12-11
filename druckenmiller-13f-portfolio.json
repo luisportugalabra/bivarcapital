@@ -1,101 +1,101 @@
 {
- "last_rebalance": "2026-08-17",
- "updated": "2026-09-04",
+ "last_rebalance": "2026-11-17",
+ "updated": "2026-12-11",
  "ytd_2026": 22.9,
- "report_date": "2026-06-30",
- "filing_date": "2026-08-14",
- "next_filing": "2026-11-16",
+ "report_date": "2026-09-30",
+ "filing_date": "2026-11-16",
+ "next_filing": "2027-01-14",
  "currency": "USD",
  "holdings": [
   {
    "ticker": "NTRA",
    "name": "Natera Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 314.18,
-   "current_price": 328.18,
-   "weight": 0.3794,
-   "return_pct": 4.46
-  },
-  {
-   "ticker": "TSM",
-   "name": "Taiwan Semiconductor Manufac",
-   "entry_date": "2026-08-17",
-   "entry_price": 431.98,
-   "current_price": 429.91,
-   "weight": 0.1235,
-   "return_pct": -0.48
-  },
-  {
-   "ticker": "STM",
-   "name": "Stmicroelectronics N V",
-   "entry_date": "2026-08-17",
-   "entry_price": 55.85,
-   "current_price": 52.3,
-   "weight": 0.1019,
-   "return_pct": -6.36
-  },
-  {
-   "ticker": "INSM",
-   "name": "Insmed Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 128.32,
-   "current_price": 126.29,
-   "weight": 0.0666,
-   "return_pct": -1.58
-  },
-  {
-   "ticker": "YPF",
-   "name": "Ypf Sociedad Anonima",
-   "entry_date": "2026-08-17",
-   "entry_price": 52.7,
-   "current_price": 52.62,
-   "weight": 0.0626,
-   "return_pct": -0.15
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon Com Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 261.31,
-   "current_price": 258.51,
-   "weight": 0.0566,
-   "return_pct": -1.07
-  },
-  {
-   "ticker": "TBBB",
-   "name": "Bbb Foods Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 48.45,
-   "current_price": 49.77,
-   "weight": 0.053,
-   "return_pct": 2.72
-  },
-  {
-   "ticker": "GOOGL",
-   "name": "Alphabet Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 344.21,
-   "current_price": 338.88,
-   "weight": 0.0527,
-   "return_pct": -1.55
-  },
-  {
-   "ticker": "EWZ",
-   "name": "Ishares Inc",
-   "entry_date": "2026-08-17",
-   "entry_price": 34.29,
-   "current_price": 38.22,
-   "weight": 0.052,
-   "return_pct": 11.45
+   "entry_date": "2026-11-17",
+   "entry_price": 304.03,
+   "current_price": 285.73,
+   "weight": 0.46,
+   "return_pct": -6.02
   },
   {
    "ticker": "STX",
    "name": "Seagate Technology Hldngs Pl",
-   "entry_date": "2026-08-17",
-   "entry_price": 995.5,
-   "current_price": 849.89,
-   "weight": 0.0516,
-   "return_pct": -14.63
+   "entry_date": "2026-11-17",
+   "entry_price": 509.66,
+   "current_price": 510.46,
+   "weight": 0.111,
+   "return_pct": 0.16
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon Com Inc",
+   "entry_date": "2026-11-17",
+   "entry_price": 254.12,
+   "current_price": 255.07,
+   "weight": 0.0678,
+   "return_pct": 0.37
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corp",
+   "entry_date": "2026-11-17",
+   "entry_price": 65.62,
+   "current_price": 71.2,
+   "weight": 0.0672,
+   "return_pct": 8.5
+  },
+  {
+   "ticker": "YPF",
+   "name": "Ypf Sociedad Anonima",
+   "entry_date": "2026-11-17",
+   "entry_price": 31.85,
+   "current_price": 32.45,
+   "weight": 0.0625,
+   "return_pct": 1.88
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software Inc",
+   "entry_date": "2026-11-17",
+   "entry_price": 50.3,
+   "current_price": 53.14,
+   "weight": 0.057,
+   "return_pct": 5.65
+  },
+  {
+   "ticker": "SE",
+   "name": "Sea Ltd",
+   "entry_date": "2026-11-17",
+   "entry_price": 69.11,
+   "current_price": 74.6,
+   "weight": 0.0546,
+   "return_pct": 7.94
+  },
+  {
+   "ticker": "EWZ",
+   "name": "Ishares Inc",
+   "entry_date": "2026-11-17",
+   "entry_price": 33.12,
+   "current_price": 30.53,
+   "weight": 0.0443,
+   "return_pct": -7.82
+  },
+  {
+   "ticker": "INSM",
+   "name": "Insmed Inc",
+   "entry_date": "2026-11-17",
+   "entry_price": 170.44,
+   "current_price": 170.49,
+   "weight": 0.0439,
+   "return_pct": 0.03
+  },
+  {
+   "ticker": "RVMD",
+   "name": "Revolution Medicines Inc",
+   "entry_date": "2026-11-17",
+   "entry_price": 173.98,
+   "current_price": 182.46,
+   "weight": 0.0315,
+   "return_pct": 4.87
   }
  ],
  "monthly_breakdown": [

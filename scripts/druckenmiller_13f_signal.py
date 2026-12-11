@@ -25,7 +25,7 @@ CIK = 1536411
 SITE = os.path.join(os.path.dirname(__file__), '..')
 PORT_JSON = os.path.join(SITE, 'druckenmiller-13f-portfolio.json')
 DATA_JSON = os.path.join(SITE, 'druckenmiller-13f-data.json')
-CUSIP_MAP = os.path.expanduser('~/druck_13f/cusip_map.json')
+CUSIP_MAP = os.path.expanduser('~/research/druck_13f/cusip_map.json')
 UA = 'Bivar Capital luisportugalabra@gmail.com'
 
 def get(url, ua=UA):
