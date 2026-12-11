@@ -1,6 +1,6 @@
 pandas>=2.0
 numpy>=1.24
-tradingview-screener>=3.0
 openpyxl>=3.1
 pyarrow>=14.0
 websocket-client>=1.6
+./scripts/vendor/tradingview_screener-3.1.0-py3-none-any.whl
