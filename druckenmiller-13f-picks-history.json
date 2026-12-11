@@ -1,0 +1,99 @@
+[
+ {
+  "start": "2026-08-17",
+  "end": "2026-11-17",
+  "holdings": [
+   {
+    "ticker": "NTRA",
+    "name": "Natera Inc",
+    "entry_date": "2026-08-17",
+    "entry_price": 314.18,
+    "weight": 0.3794,
+    "current_price": 314.18,
+    "exit_price": 288.48
+   },
+   {
+    "ticker": "TSM",
+    "name": "Taiwan Semiconductor",
+    "entry_date": "2026-08-17",
+    "entry_price": 431.98,
+    "weight": 0.1235,
+    "current_price": 431.98,
+    "exit_price": 373.45
+   },
+   {
+    "ticker": "STM",
+    "name": "STMicroelectronics",
+    "entry_date": "2026-08-17",
+    "entry_price": 55.85,
+    "weight": 0.1019,
+    "current_price": 55.85,
+    "exit_price": 44.53
+   },
+   {
+    "ticker": "INSM",
+    "name": "Insmed Inc",
+    "entry_date": "2026-08-17",
+    "entry_price": 128.32,
+    "weight": 0.0666,
+    "current_price": 128.32,
+    "exit_price": 122.88
+   },
+   {
+    "ticker": "YPF",
+    "name": "YPF SA",
+    "entry_date": "2026-08-17",
+    "entry_price": 52.7,
+    "weight": 0.0626,
+    "current_price": 52.7,
+    "exit_price": 35.64
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon.com",
+    "entry_date": "2026-08-17",
+    "entry_price": 261.31,
+    "weight": 0.0566,
+    "current_price": 261.31,
+    "exit_price": 257.75
+   },
+   {
+    "ticker": "TBBB",
+    "name": "T-Bill?",
+    "entry_date": "2026-08-17",
+    "entry_price": 48.45,
+    "weight": 0.053,
+    "current_price": 48.45,
+    "exit_price": 68.9
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc",
+    "entry_date": "2026-08-17",
+    "entry_price": 344.21,
+    "weight": 0.0527,
+    "current_price": 344.21,
+    "exit_price": 283.72
+   },
+   {
+    "ticker": "EWZ",
+    "name": "iShares MSCI Brazil",
+    "entry_date": "2026-08-17",
+    "entry_price": 34.29,
+    "weight": 0.052,
+    "current_price": 34.29,
+    "exit_price": 30.92
+   },
+   {
+    "ticker": "STX",
+    "name": "Seagate Technology",
+    "entry_date": "2026-08-17",
+    "entry_price": 995.5,
+    "weight": 0.0516,
+    "current_price": 995.5,
+    "exit_price": 499.0
+   }
+  ],
+  "return_pct": -11.0
+ }
+]

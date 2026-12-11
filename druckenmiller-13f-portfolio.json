@@ -1,7 +1,7 @@
 {
  "last_rebalance": "2026-11-17",
  "updated": "2026-12-11",
- "ytd_2026": 22.9,
+ "ytd_2026": -1.68,
  "report_date": "2026-09-30",
  "filing_date": "2026-11-16",
  "next_filing": "2027-01-14",
@@ -11,91 +11,101 @@
    "ticker": "NTRA",
    "name": "Natera Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 304.03,
-   "current_price": 285.73,
+   "entry_price": 288.48,
+   "current_price": 286.65,
    "weight": 0.46,
-   "return_pct": -6.02
+   "return_pct": -0.63,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "STX",
    "name": "Seagate Technology Hldngs Pl",
    "entry_date": "2026-11-17",
-   "entry_price": 509.66,
-   "current_price": 510.46,
+   "entry_price": 499.0,
+   "current_price": 509.14,
    "weight": 0.111,
-   "return_pct": 0.16
+   "return_pct": 2.03,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon Com Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 254.12,
-   "current_price": 255.07,
+   "entry_price": 257.75,
+   "current_price": 254.91,
    "weight": 0.0678,
-   "return_pct": 0.37
+   "return_pct": -1.1,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "FOXA",
    "name": "Fox Corp",
    "entry_date": "2026-11-17",
-   "entry_price": 65.62,
-   "current_price": 71.2,
+   "entry_price": 67.95,
+   "current_price": 71.28,
    "weight": 0.0672,
-   "return_pct": 8.5
+   "return_pct": 4.9,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "YPF",
    "name": "Ypf Sociedad Anonima",
    "entry_date": "2026-11-17",
-   "entry_price": 31.85,
-   "current_price": 32.45,
+   "entry_price": 35.64,
+   "current_price": 32.59,
    "weight": 0.0625,
-   "return_pct": 1.88
+   "return_pct": -8.56,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "U",
    "name": "Unity Software Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 50.3,
-   "current_price": 53.14,
+   "entry_price": 51.88,
+   "current_price": 53.43,
    "weight": 0.057,
-   "return_pct": 5.65
+   "return_pct": 2.99,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "SE",
    "name": "Sea Ltd",
    "entry_date": "2026-11-17",
-   "entry_price": 69.11,
-   "current_price": 74.6,
+   "entry_price": 71.63,
+   "current_price": 74.91,
    "weight": 0.0546,
-   "return_pct": 7.94
+   "return_pct": 4.58,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "EWZ",
    "name": "Ishares Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 33.12,
-   "current_price": 30.53,
+   "entry_price": 30.92,
+   "current_price": 30.56,
    "weight": 0.0443,
-   "return_pct": -7.82
+   "return_pct": -1.16,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "INSM",
    "name": "Insmed Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 170.44,
-   "current_price": 170.49,
+   "entry_price": 122.88,
+   "current_price": 170.51,
    "weight": 0.0439,
-   "return_pct": 0.03
+   "return_pct": 38.76,
+   "entry_price_split_checked": "2026-12-11"
   },
   {
    "ticker": "RVMD",
    "name": "Revolution Medicines Inc",
    "entry_date": "2026-11-17",
-   "entry_price": 173.98,
-   "current_price": 182.46,
+   "entry_price": 166.87,
+   "current_price": 182.52,
    "weight": 0.0315,
-   "return_pct": 4.87
+   "return_pct": 9.38,
+   "entry_price_split_checked": "2026-12-11"
   }
  ],
  "monthly_breakdown": [
@@ -142,16 +152,42 @@
    "tickers": []
   },
   {
-   "month": "Aug 2026",
-   "return_pct": 10.81,
+   "month": "2026-08-17 \u2192 2026-11-17",
    "is_current": false,
-   "tickers": []
+   "start": "2026-08-17",
+   "end": "2026-11-17",
+   "tickers": [
+    "NTRA",
+    "TSM",
+    "STM",
+    "INSM",
+    "YPF",
+    "AMZN",
+    "TBBB",
+    "GOOGL",
+    "EWZ",
+    "STX"
+   ],
+   "return_pct": -11.0
   },
   {
-   "month": "Sep 2026",
-   "return_pct": 2.4,
+   "month": "2026-11-17 \u2192 present (QTD)",
    "is_current": true,
-   "tickers": []
+   "start": "2026-11-17",
+   "end": "2026-12-11",
+   "tickers": [
+    "NTRA",
+    "STX",
+    "AMZN",
+    "FOXA",
+    "YPF",
+    "U",
+    "SE",
+    "EWZ",
+    "INSM",
+    "RVMD"
+   ],
+   "return_pct": 2.02
   }
  ],
  "is_live": true,

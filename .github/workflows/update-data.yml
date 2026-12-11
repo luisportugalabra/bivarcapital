@@ -63,6 +63,10 @@ jobs:
         continue-on-error: true
         run: python scripts/daily-update.py
 
+      - name: Update Druckenmiller 13F YTD/QTD
+        continue-on-error: true
+        run: python scripts/druckenmiller_13f_ytd.py
+
       - name: Commit and push
         run: |
           git config user.name  'github-actions[bot]'

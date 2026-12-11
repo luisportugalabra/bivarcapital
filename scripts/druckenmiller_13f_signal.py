@@ -26,6 +26,7 @@ SITE = os.path.join(os.path.dirname(__file__), '..')
 PORT_JSON = os.path.join(SITE, 'druckenmiller-13f-portfolio.json')
 DATA_JSON = os.path.join(SITE, 'druckenmiller-13f-data.json')
 CUSIP_MAP = os.path.expanduser('~/research/druck_13f/cusip_map.json')
+HISTORY_JSON = os.path.join(SITE, 'druckenmiller-13f-picks-history.json')
 UA = 'Bivar Capital luisportugalabra@gmail.com'
 
 def get(url, ua=UA):
@@ -58,9 +59,15 @@ def parse_infotable(cik, accession):
                     'value': float(it.findtext('value','0').replace(',',''))})
     return out
 
-def yahoo_price(ticker):
+def yahoo_price(ticker, start_ts=None):
     y = ticker.replace('.','-')
-    p2 = int(dt.datetime.now().timestamp()); p1 = p2 - 86400*14
+    p2 = int(dt.datetime.now().timestamp())
+    # Default 14-day lookback is for the common case (script run within days of
+    # the rebalance). When it's run late, start_ts is the actual entry_date
+    # (minus a weekend/holiday buffer) so the entry price doesn't silently fall
+    # forward onto whatever day the script happens to run — this previously
+    # mis-booked every Nov 2026 entry onto Nov 27 instead of the real Nov 17.
+    p1 = start_ts if start_ts is not None else p2 - 86400*14
     url = f'https://query1.finance.yahoo.com/v8/finance/chart/{y}?period1={p1}&period2={p2}&interval=1d'
     try:
         d = json.loads(get(url, ua='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'))
@@ -74,6 +81,40 @@ def next_trading_day(date):
     d = date + dt.timedelta(days=1)
     while d.weekday() >= 5: d += dt.timedelta(days=1)
     return d
+
+def _archive_closing_book(old_holdings, exit_date):
+    """
+    Record the book that's about to be replaced into picks-history, with its
+    realized value-weighted return over its full holding period. Without
+    this, rolling the portfolio on a new filing silently throws away the
+    only record of what was actually held — which is what made the Aug17-
+    Nov17 period unrecoverable from the JSON alone (had to pull it back out
+    of git history).
+    """
+    if not old_holdings:
+        return
+    exit_ts_start = int(dt.datetime.combine(exit_date - dt.timedelta(days=5), dt.time()).timestamp())
+    start_date = min(dt.date.fromisoformat(h['entry_date']) for h in old_holdings)
+    period_return = 0.0
+    archived = []
+    for h in old_holdings:
+        exit_price = h.get('current_price')
+        closes = yahoo_price(h['ticker'], exit_ts_start)
+        exit_ts = dt.datetime.combine(exit_date, dt.time()).timestamp()
+        on_or_before = [c for t, c in closes if t <= exit_ts + 12*3600]
+        if on_or_before:
+            exit_price = round(on_or_before[-1], 2)
+        archived.append({**h, 'exit_price': exit_price})
+        if h.get('entry_price') and exit_price:
+            period_return += h['weight'] * (exit_price / h['entry_price'] - 1)
+    try:
+        history = json.load(open(HISTORY_JSON))
+    except (FileNotFoundError, json.JSONDecodeError):
+        history = []
+    history.append({'start': str(start_date), 'end': str(exit_date),
+                     'holdings': archived, 'return_pct': round(period_return * 100, 2)})
+    json.dump(history, open(HISTORY_JSON, 'w'), indent=1)
+    print(f'  Archived closing book ({start_date} -> {exit_date}): {period_return*100:+.2f}%')
 
 def main():
     port = json.load(open(PORT_JSON))
@@ -100,6 +141,7 @@ def main():
             print(f'  WARNING unmapped: {len(unmapped)} positions, {miss/tot_all*100:.2f}% of value')
             for c,n,v in unmapped: print('   ', c, n)
         entry_date = next_trading_day(dt.date.fromisoformat(fdate))
+        _archive_closing_book(port.get('holdings', []), entry_date)
         top = sorted(agg.values(), key=lambda x: -x['value'])[:10]
         tot = sum(a['value'] for a in top)
         holdings = []
@@ -119,9 +161,11 @@ def main():
     # refresh prices
     stale = []
     for h in port['holdings']:
-        closes = yahoo_price(h['ticker'])
+        entry_date = dt.date.fromisoformat(h['entry_date'])
+        start_ts = int(dt.datetime.combine(entry_date - dt.timedelta(days=5), dt.time()).timestamp())
+        closes = yahoo_price(h['ticker'], start_ts if h['entry_price'] is None else None)
         if not closes: stale.append(h['ticker']); continue
-        entry_ts = dt.datetime.fromisoformat(h['entry_date']).timestamp()
+        entry_ts = dt.datetime.combine(entry_date, dt.time()).timestamp()
         on_or_after = [c for t,c in closes if t >= entry_ts - 12*3600]
         if h['entry_price'] is None and on_or_after:
             h['entry_price'] = round(on_or_after[0], 2)
