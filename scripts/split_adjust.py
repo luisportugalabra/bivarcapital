@@ -6,25 +6,38 @@ current_price keeps getting refreshed live. If the ticker splits in
 between, entry_price is still on the old share basis while current_price
 is already on the new one — direct comparison produces a fake return
 (e.g. SNDK's Nov 2026 8-for-1 split showed as a ~-70% loss instead of
-the real ~+140% gain). Call this once per ticker before computing
-return_pct so entry_price is rebased onto the current share count.
+the real ~+140% gain).
+
+Call this once per ticker, every run, before computing return_pct. It
+mutates holding['entry_price'] in place and is idempotent: it tracks
+the date it last checked for splits in holding['entry_price_split_checked']
+(seeded from entry_date on first run) and only folds in splits that
+happened *after* that date, so re-running it never re-applies the same
+split twice.
 """
 
 
-def split_adjusted_entry(yf_ticker, entry_date, entry_price):
+def split_adjusted_entry(yf_ticker, holding):
     import pandas as pd
 
-    if not entry_price or not entry_date:
+    entry_price = holding.get('entry_price')
+    checked_from = holding.get('entry_price_split_checked') or holding.get('entry_date')
+    if not entry_price or not checked_from:
         return entry_price
+    today_str = str(pd.Timestamp.today().date())
     try:
         splits = yf_ticker.splits
-        if len(splits) == 0:
-            return entry_price
-        cutoff = pd.Timestamp(entry_date)
-        idx = splits.index
-        if idx.tz is not None and cutoff.tz is None:
-            cutoff = cutoff.tz_localize(idx.tz)
-        ratio = splits[idx > cutoff].prod()
-        return entry_price / ratio if ratio else entry_price
+        if len(splits):
+            cutoff = pd.Timestamp(checked_from)
+            idx = splits.index
+            if idx.tz is not None and cutoff.tz is None:
+                cutoff = cutoff.tz_localize(idx.tz)
+            new_splits = splits[idx > cutoff]
+            ratio = new_splits.prod() if len(new_splits) else 1.0
+            if ratio and ratio != 1.0:
+                entry_price = entry_price / ratio
+                holding['entry_price'] = entry_price
+        holding['entry_price_split_checked'] = today_str
     except Exception:
-        return entry_price
+        pass
+    return entry_price

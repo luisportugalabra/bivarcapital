@@ -128,11 +128,10 @@ for h in portfolio.get('holdings', []):
     h = h.copy()
     tk = h['ticker']
     cp = intraday.get(tk) or get_price(tk, today)
-    ep = h.get('entry_price')
     if cp:
         h['current_price'] = round(cp, 4)
-    if ep and h.get('current_price'):
-        ep = split_adjusted_entry(yf.Ticker(tk + '.TO'), h.get('entry_date'), ep)
+    if h.get('entry_price') and h.get('current_price'):
+        ep = split_adjusted_entry(yf.Ticker(tk + '.TO'), h)
         h['entry_price'] = round(ep, 4)
         h['return_pct'] = round((h['current_price'] / ep - 1) * 100, 2)
     holdings.append(h)

@@ -197,9 +197,8 @@ if os.path.exists(mom_path):
             cp = tv_prices.get(tk) or yf_prices.get(tk)
             if cp:
                 h['current_price'] = round(cp, 2)
-                ep = h.get('entry_price')
-                if ep:
-                    ep = split_adjusted_entry(yf.Ticker(tk), h.get('entry_date'), ep)
+                if h.get('entry_price'):
+                    ep = split_adjusted_entry(yf.Ticker(tk), h)
                     h['entry_price'] = round(ep, 2)
                     h['return_pct'] = round((cp / ep - 1) * 100, 2)
         mom['updated'] = now
@@ -226,9 +225,8 @@ if os.path.exists(uk_path):
                     else:
                         cp = float(uk_dl['Close'][yt].dropna().iloc[-1])
                     h['current_price'] = round(cp, 1)
-                    ep = h.get('entry_price')
-                    if ep:
-                        ep = split_adjusted_entry(yf.Ticker(yt), h.get('entry_date'), ep)
+                    if h.get('entry_price'):
+                        ep = split_adjusted_entry(yf.Ticker(yt), h)
                         h['entry_price'] = round(ep, 1)
                         h['return_pct'] = round((cp / ep - 1) * 100, 2)
                 except Exception:
