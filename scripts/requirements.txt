@@ -4,4 +4,3 @@ tradingview-screener>=3.0
 openpyxl>=3.1
 pyarrow>=14.0
 websocket-client>=1.6
-git+https://github.com/rongardF/tvdatafeed.git
