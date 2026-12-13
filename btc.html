@@ -51,6 +51,11 @@ h1{font-family:'DM Serif Display',serif;font-size:2rem;font-weight:400;text-alig
 .rules strong{color:var(--text)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px}
 .stat{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px;text-align:center}
+.hist-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.hist-cell{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:7px;padding:8px 4px;text-align:center}
+.hist-cell .v{font-family:'JetBrains Mono',monospace;font-size:.78rem;font-weight:600}
+.hist-cell .l{font-size:.52rem;color:var(--muted);margin-top:3px;font-family:'JetBrains Mono',monospace}
+@media(max-width:500px){.hist-grid{grid-template-columns:repeat(3,1fr)}}
 .stat .v{font-family:'JetBrains Mono',monospace;font-size:.9rem;font-weight:600}
 .stat .l{font-size:.45rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
 .footer{text-align:center;padding-top:24px;border-top:1px solid var(--border)}
@@ -145,10 +150,10 @@ h1{font-family:'DM Serif Display',serif;font-size:2rem;font-weight:400;text-alig
 
 <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:24px">
   <h3 style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px">Yearly Returns</h3>
-  <div id="yearly-returns" style="display:flex;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.72rem"></div>
-  <h3 style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:18px 0 12px">2026 Month-by-Month</h3>
-  <div id="monthly-returns" style="display:flex;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.72rem"></div>
-  <p id="history-updated" style="margin-top:12px;font-size:.6rem;color:var(--muted)"></p>
+  <div id="yearly-returns" class="hist-grid"></div>
+  <h3 style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:20px 0 12px">2026 Month-by-Month <span id="ytd-badge" style="color:var(--muted);text-transform:none;letter-spacing:0"></span></h3>
+  <div id="monthly-returns" class="hist-grid"></div>
+  <p id="history-updated" style="margin-top:14px;font-size:.58rem;color:var(--muted)"></p>
 </div>
 
 <div style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px;margin-bottom:24px;text-align:center">
@@ -530,16 +535,14 @@ fetch('/crypto-signal-history.json?' + Date.now())
   .then(r => r.json())
   .then(d => {
     const asset = d.btc;
-    const yEl = document.getElementById('yearly-returns');
-    yEl.innerHTML = asset.yearly.map(y => {
-      const c = y.return_pct >= 0 ? 'var(--green)' : 'var(--red)';
-      return '<span>' + y.year + ' <span style="color:' + c + '">' + (y.return_pct >= 0 ? '+' : '') + y.return_pct.toFixed(1) + '%</span></span>';
-    }).join('');
-    const mEl = document.getElementById('monthly-returns');
-    mEl.innerHTML = asset.monthly_current_year.map(m => {
-      const c = m.return_pct >= 0 ? 'var(--green)' : 'var(--red)';
-      return '<span>' + m.month + ' <span style="color:' + c + '">' + (m.return_pct >= 0 ? '+' : '') + m.return_pct.toFixed(1) + '%</span></span>';
-    }).join('') + '<span style="margin-left:4px;color:var(--muted)">YTD: <span style="color:' + (asset.ytd_2026 >= 0 ? 'var(--green)' : 'var(--red)') + '">' + (asset.ytd_2026 >= 0 ? '+' : '') + asset.ytd_2026.toFixed(1) + '%</span></span>';
+    const cell = (label, pct) => {
+      const c = pct >= 0 ? 'var(--green)' : 'var(--red)';
+      return '<div class="hist-cell"><div class="v" style="color:' + c + '">' + (pct >= 0 ? '+' : '') + pct.toFixed(1) + '%</div><div class="l">' + label + '</div></div>';
+    };
+    document.getElementById('yearly-returns').innerHTML = asset.yearly.map(y => cell(y.year, y.return_pct)).join('');
+    document.getElementById('monthly-returns').innerHTML = asset.monthly_current_year.map(m => cell(m.month.replace(' 2026',''), m.return_pct)).join('');
+    const ytdColor = asset.ytd_2026 >= 0 ? 'var(--green)' : 'var(--red)';
+    document.getElementById('ytd-badge').innerHTML = '· YTD: <strong style="color:' + ytdColor + '">' + (asset.ytd_2026 >= 0 ? '+' : '') + asset.ytd_2026.toFixed(1) + '%</strong>';
     document.getElementById('history-updated').textContent = 'Returns computed day-by-day from the live rule, no lookahead · updated ' + d.updated;
   })
   .catch(() => {});
