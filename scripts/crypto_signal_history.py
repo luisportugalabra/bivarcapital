@@ -69,8 +69,9 @@ def daily_returns_btc(dates, closes):
         var = sum((r - mean)**2 for r in rets20) / 19
         vol = (var ** 0.5) * (365 ** 0.5) * 100
         invested = rsi > 54 and closes[i] > ma155 and vol < 100
-        day_ret = closes[i+1] / closes[i] - 1 if invested else 0.0
-        out.append((dates[i+1], day_ret))
+        bh_ret = closes[i+1] / closes[i] - 1
+        day_ret = bh_ret if invested else 0.0
+        out.append((dates[i+1], day_ret, bh_ret))
     return out
 
 
@@ -81,44 +82,55 @@ def daily_returns_eth(dates, closes):
         ma30 = sum(closes[i-29:i+1]) / 30
         rsi = rsi14(closes, i)
         invested = rsi > 52 and closes[i] > ma30
-        day_ret = closes[i+1] / closes[i] - 1 if invested else 0.0
-        out.append((dates[i+1], day_ret))
+        bh_ret = closes[i+1] / closes[i] - 1
+        day_ret = bh_ret if invested else 0.0
+        out.append((dates[i+1], day_ret, bh_ret))
     return out
 
 
+def _chain(rows):
+    factor = 1.0
+    for r in rows:
+        factor *= (1 + r)
+    return factor
+
+
 def summarize(daily):
-    """[(date_str, ret), ...] -> {yearly: [...], monthly_current_year: [...], ytd}"""
+    """[(date_str, strat_ret, bh_ret), ...] -> {yearly, monthly_current_year, ytd, ytd_bh}"""
     this_year = datetime.now(timezone.utc).year
     by_year = {}
-    for d, r in daily:
+    for d, r, bh in daily:
         y = int(d[:4])
-        by_year.setdefault(y, []).append((d, r))
+        by_year.setdefault(y, []).append((d, r, bh))
 
     yearly = []
     for y in sorted(by_year):
         if y == this_year:
             continue
-        factor = 1.0
-        for _, r in by_year[y]:
-            factor *= (1 + r)
-        yearly.append({'year': y, 'return_pct': round((factor - 1) * 100, 2)})
+        rows = by_year[y]
+        strat_pct = round((_chain(r for _, r, _ in rows) - 1) * 100, 2)
+        bh_pct = round((_chain(bh for _, _, bh in rows) - 1) * 100, 2)
+        yearly.append({'year': y, 'return_pct': strat_pct, 'bh_pct': bh_pct})
 
     monthly_current = []
-    ytd_factor = 1.0
+    ytd_factor = ytd_bh_factor = 1.0
     cur_rows = by_year.get(this_year, [])
     by_month = {}
-    for d, r in cur_rows:
-        by_month.setdefault(d[:7], []).append(r)
+    for d, r, bh in cur_rows:
+        by_month.setdefault(d[:7], []).append((r, bh))
     for ym in sorted(by_month):
-        factor = 1.0
-        for r in by_month[ym]:
-            factor *= (1 + r)
-        ytd_factor *= factor
+        rows = by_month[ym]
+        strat_factor = _chain(r for r, _ in rows)
+        bh_factor = _chain(bh for _, bh in rows)
+        ytd_factor *= strat_factor
+        ytd_bh_factor *= bh_factor
         label = datetime.strptime(ym, '%Y-%m').strftime('%b %Y')
-        monthly_current.append({'month': label, 'return_pct': round((factor - 1) * 100, 2)})
+        monthly_current.append({'month': label, 'return_pct': round((strat_factor - 1) * 100, 2),
+                                 'bh_pct': round((bh_factor - 1) * 100, 2)})
 
     return {'yearly': yearly, 'monthly_current_year': monthly_current,
-            'ytd_2026': round((ytd_factor - 1) * 100, 2)}
+            'ytd_2026': round((ytd_factor - 1) * 100, 2),
+            'ytd_2026_bh': round((ytd_bh_factor - 1) * 100, 2)}
 
 
 def main():
