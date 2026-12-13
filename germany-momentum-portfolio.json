@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "ytd_2026": 2.68,
   "regime": "momentum",
   "currency": "EUR",
@@ -15,7 +15,7 @@
       "current_price": 40.3,
       "weight": 0.1,
       "return_pct": 405.01,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "M7U",
@@ -25,7 +25,7 @@
       "current_price": 22.5,
       "weight": 0.1,
       "return_pct": -11.76,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "A1OS",
@@ -35,7 +35,7 @@
       "current_price": 79.4,
       "weight": 0.1,
       "return_pct": -1.0,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "DHER",
@@ -45,7 +45,7 @@
       "current_price": 37.52,
       "weight": 0.1,
       "return_pct": -0.48,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "NF4",
@@ -55,7 +55,7 @@
       "current_price": 84.5,
       "weight": 0.1,
       "return_pct": 4.32,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "JEN",
@@ -65,7 +65,7 @@
       "current_price": 35.92,
       "weight": 0.1,
       "return_pct": -7.9,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "BEZ",
@@ -75,7 +75,7 @@
       "current_price": 6.62,
       "weight": 0.1,
       "return_pct": -0.3,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "BAYN",
@@ -85,7 +85,7 @@
       "current_price": 53.36,
       "weight": 0.1,
       "return_pct": 6.68,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "OHB",
@@ -95,7 +95,7 @@
       "current_price": 210.0,
       "weight": 0.1,
       "return_pct": -3.23,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     },
     {
       "ticker": "MLP",
@@ -105,7 +105,7 @@
       "current_price": 11.12,
       "weight": 0.1,
       "return_pct": 0.54,
-      "entry_price_split_checked": "2026-12-12"
+      "entry_price_split_checked": "2026-12-13"
     }
   ],
   "monthly_breakdown": [
