@@ -120,6 +120,14 @@ h1{font-family:'DM Serif Display',serif;font-size:2rem;font-weight:400;text-alig
   <p style="margin-top:12px;font-size:.7rem;color:var(--muted)">Backtest: Aug 2017 – Oct 2026 (9.2 years, Binance ETHUSDT daily). Not investment advice.</p>
 </div>
 
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:24px">
+  <h3 style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px">Yearly Returns</h3>
+  <div id="yearly-returns" style="display:flex;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.72rem"></div>
+  <h3 style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:18px 0 12px">2026 Month-by-Month</h3>
+  <div id="monthly-returns" style="display:flex;flex-wrap:wrap;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.72rem"></div>
+  <p id="history-updated" style="margin-top:12px;font-size:.6rem;color:var(--muted)"></p>
+</div>
+
 <div class="footer">
   <p><a href="/" style="color:var(--accent)">Bivar Capital</a> &middot; <a href="/research/eth_strategy_report.html" style="color:var(--muted)">Full Report</a></p>
   <p style="margin-top:6px">Data from Binance / CoinGecko. Updated on page load.</p>
@@ -222,6 +230,25 @@ async function fetchETH() {
   }
 }
 fetchETH();
+
+// Yearly + current-year monthly returns (from crypto_signal_history.py, updated daily)
+fetch('/crypto-signal-history.json?' + Date.now())
+  .then(r => r.json())
+  .then(d => {
+    const asset = d.eth;
+    const yEl = document.getElementById('yearly-returns');
+    yEl.innerHTML = asset.yearly.map(y => {
+      const c = y.return_pct >= 0 ? 'var(--green)' : 'var(--red)';
+      return '<span>' + y.year + ' <span style="color:' + c + '">' + (y.return_pct >= 0 ? '+' : '') + y.return_pct.toFixed(1) + '%</span></span>';
+    }).join('');
+    const mEl = document.getElementById('monthly-returns');
+    mEl.innerHTML = asset.monthly_current_year.map(m => {
+      const c = m.return_pct >= 0 ? 'var(--green)' : 'var(--red)';
+      return '<span>' + m.month + ' <span style="color:' + c + '">' + (m.return_pct >= 0 ? '+' : '') + m.return_pct.toFixed(1) + '%</span></span>';
+    }).join('') + '<span style="margin-left:4px;color:var(--muted)">YTD: <span style="color:' + (asset.ytd_2026 >= 0 ? 'var(--green)' : 'var(--red)') + '">' + (asset.ytd_2026 >= 0 ? '+' : '') + asset.ytd_2026.toFixed(1) + '%</span></span>';
+    document.getElementById('history-updated').textContent = 'Returns computed day-by-day from the live rule, no lookahead · updated ' + d.updated;
+  })
+  .catch(() => {});
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script><script src="/auth.js?v=2"></script></body>
 </html>

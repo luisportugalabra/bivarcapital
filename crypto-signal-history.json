@@ -1,0 +1,193 @@
+{
+ "updated": "2026-12-11 16:38 UTC",
+ "btc": {
+  "yearly": [
+   {
+    "year": 2016,
+    "return_pct": 37.93
+   },
+   {
+    "year": 2017,
+    "return_pct": 648.15
+   },
+   {
+    "year": 2018,
+    "return_pct": -17.6
+   },
+   {
+    "year": 2019,
+    "return_pct": 130.55
+   },
+   {
+    "year": 2020,
+    "return_pct": 182.4
+   },
+   {
+    "year": 2021,
+    "return_pct": 55.81
+   },
+   {
+    "year": 2022,
+    "return_pct": -0.72
+   },
+   {
+    "year": 2023,
+    "return_pct": 71.5
+   },
+   {
+    "year": 2024,
+    "return_pct": 96.05
+   },
+   {
+    "year": 2025,
+    "return_pct": 5.96
+   }
+  ],
+  "monthly_current_year": [
+   {
+    "month": "Jan 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Feb 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Mar 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Apr 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "May 2026",
+    "return_pct": 0.45
+   },
+   {
+    "month": "Jun 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Jul 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Aug 2026",
+    "return_pct": 13.38
+   },
+   {
+    "month": "Sep 2026",
+    "return_pct": -2.58
+   },
+   {
+    "month": "Oct 2026",
+    "return_pct": 2.7
+   },
+   {
+    "month": "Nov 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Dec 2026",
+    "return_pct": 0.0
+   }
+  ],
+  "ytd_2026": 13.93
+ },
+ "eth": {
+  "yearly": [
+   {
+    "year": 2016,
+    "return_pct": 357.78
+   },
+   {
+    "year": 2017,
+    "return_pct": 5142.05
+   },
+   {
+    "year": 2018,
+    "return_pct": 6.37
+   },
+   {
+    "year": 2019,
+    "return_pct": 35.31
+   },
+   {
+    "year": 2020,
+    "return_pct": 276.35
+   },
+   {
+    "year": 2021,
+    "return_pct": 270.38
+   },
+   {
+    "year": 2022,
+    "return_pct": 0.07
+   },
+   {
+    "year": 2023,
+    "return_pct": 20.99
+   },
+   {
+    "year": 2024,
+    "return_pct": 47.02
+   },
+   {
+    "year": 2025,
+    "return_pct": 55.4
+   }
+  ],
+  "monthly_current_year": [
+   {
+    "month": "Jan 2026",
+    "return_pct": 1.95
+   },
+   {
+    "month": "Feb 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Mar 2026",
+    "return_pct": -7.14
+   },
+   {
+    "month": "Apr 2026",
+    "return_pct": 1.71
+   },
+   {
+    "month": "May 2026",
+    "return_pct": -1.69
+   },
+   {
+    "month": "Jun 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Jul 2026",
+    "return_pct": 5.02
+   },
+   {
+    "month": "Aug 2026",
+    "return_pct": 28.46
+   },
+   {
+    "month": "Sep 2026",
+    "return_pct": -2.75
+   },
+   {
+    "month": "Oct 2026",
+    "return_pct": 1.0
+   },
+   {
+    "month": "Nov 2026",
+    "return_pct": 0.0
+   },
+   {
+    "month": "Dec 2026",
+    "return_pct": 0.0
+   }
+  ],
+  "ytd_2026": 25.43
+ }
+}
