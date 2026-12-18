@@ -1,11 +1,11 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "ytd_2026": 5.96,
   "regime": "defensive",
   "currency": "CAD",
-  "tsx": 34241.1,
-  "tsx_ma75": 35523.2,
+  "tsx": 34530.1,
+  "tsx_ma75": 35505.9,
   "holdings": [],
   "monthly_breakdown": [
     {
