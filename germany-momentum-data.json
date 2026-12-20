@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "regime": "momentum",
-  "dax": 25175.5,
-  "dax_ma200": 25066.7,
-  "pct_above_ma": 0.4,
+  "dax": 25464.9,
+  "dax_ma200": 25074.2,
+  "pct_above_ma": 1.6,
   "total_eligible": 271,
   "portfolio": [
     {
@@ -11,13 +11,23 @@
       "ticker": "SNG",
       "name": "SINGULUS TECHNOLOGIES AG",
       "ret_12m": 3662.3,
-      "mcap_b": 0.37,
+      "mcap_b": 0.408,
       "adv_eur": 6276282,
       "weight": 0.1,
       "selected": true
     },
     {
       "rank": 2,
+      "ticker": "LEOW",
+      "name": "Leo International Precision Health Aktiengesellschaft",
+      "ret_12m": 362.53,
+      "mcap_b": 0.059,
+      "adv_eur": 57020,
+      "weight": 0.1,
+      "selected": true
+    },
+    {
+      "rank": 3,
       "ticker": "M7U",
       "name": "Nynomic AG",
       "ret_12m": 147.96,
@@ -27,47 +37,47 @@
       "selected": true
     },
     {
-      "rank": 3,
+      "rank": 4,
       "ticker": "VAD",
       "name": "VANEA AG",
       "ret_12m": 100.0,
-      "mcap_b": 0.149,
+      "mcap_b": 0.174,
       "adv_eur": 26936,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "ticker": "JEN",
       "name": "Jenoptik AG",
       "ret_12m": 99.25,
-      "mcap_b": 2.133,
+      "mcap_b": 2.143,
       "adv_eur": 4805090,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 5,
+      "rank": 6,
       "ticker": "OHB",
       "name": "OHB SE",
       "ret_12m": 98.15,
-      "mcap_b": 4.226,
+      "mcap_b": 4.278,
       "adv_eur": 6638542,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 6,
+      "rank": 7,
       "ticker": "AIXA",
       "name": "AIXTRON SE",
       "ret_12m": 93.87,
-      "mcap_b": 3.433,
+      "mcap_b": 3.595,
       "adv_eur": 26397420,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 7,
+      "rank": 8,
       "ticker": "MED",
       "name": "MEDICLIN Aktiengesellschaft",
       "ret_12m": 88.17,
@@ -77,7 +87,7 @@
       "selected": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "ticker": "BEZ",
       "name": "Berentzen-Gruppe AG",
       "ret_12m": 80.82,
@@ -87,22 +97,12 @@
       "selected": true
     },
     {
-      "rank": 9,
+      "rank": 10,
       "ticker": "DHER",
       "name": "Delivery Hero SE",
       "ret_12m": 78.93,
-      "mcap_b": 11.782,
+      "mcap_b": 11.961,
       "adv_eur": 13261306,
-      "weight": 0.1,
-      "selected": true
-    },
-    {
-      "rank": 10,
-      "ticker": "BSL",
-      "name": "Basler AG",
-      "ret_12m": 77.88,
-      "mcap_b": 0.757,
-      "adv_eur": 1049541,
       "weight": 0.1,
       "selected": true
     }
@@ -113,13 +113,23 @@
       "ticker": "SNG",
       "name": "SINGULUS TECHNOLOGIES AG",
       "ret_12m": 3662.3,
-      "mcap_b": 0.37,
+      "mcap_b": 0.408,
       "adv_eur": 6276282,
       "weight": 0.1,
       "selected": true
     },
     {
       "rank": 2,
+      "ticker": "LEOW",
+      "name": "Leo International Precision Health Aktiengesellschaft",
+      "ret_12m": 362.53,
+      "mcap_b": 0.059,
+      "adv_eur": 57020,
+      "weight": 0.1,
+      "selected": true
+    },
+    {
+      "rank": 3,
       "ticker": "M7U",
       "name": "Nynomic AG",
       "ret_12m": 147.96,
@@ -129,47 +139,47 @@
       "selected": true
     },
     {
-      "rank": 3,
+      "rank": 4,
       "ticker": "VAD",
       "name": "VANEA AG",
       "ret_12m": 100.0,
-      "mcap_b": 0.149,
+      "mcap_b": 0.174,
       "adv_eur": 26936,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "ticker": "JEN",
       "name": "Jenoptik AG",
       "ret_12m": 99.25,
-      "mcap_b": 2.133,
+      "mcap_b": 2.143,
       "adv_eur": 4805090,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 5,
+      "rank": 6,
       "ticker": "OHB",
       "name": "OHB SE",
       "ret_12m": 98.15,
-      "mcap_b": 4.226,
+      "mcap_b": 4.278,
       "adv_eur": 6638542,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 6,
+      "rank": 7,
       "ticker": "AIXA",
       "name": "AIXTRON SE",
       "ret_12m": 93.87,
-      "mcap_b": 3.433,
+      "mcap_b": 3.595,
       "adv_eur": 26397420,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 7,
+      "rank": 8,
       "ticker": "MED",
       "name": "MEDICLIN Aktiengesellschaft",
       "ret_12m": 88.17,
@@ -179,7 +189,7 @@
       "selected": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "ticker": "BEZ",
       "name": "Berentzen-Gruppe AG",
       "ret_12m": 80.82,
@@ -189,67 +199,67 @@
       "selected": true
     },
     {
-      "rank": 9,
+      "rank": 10,
       "ticker": "DHER",
       "name": "Delivery Hero SE",
       "ret_12m": 78.93,
-      "mcap_b": 11.782,
+      "mcap_b": 11.961,
       "adv_eur": 13261306,
       "weight": 0.1,
       "selected": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "ticker": "BSL",
       "name": "Basler AG",
       "ret_12m": 77.88,
-      "mcap_b": 0.757,
+      "mcap_b": 0.745,
       "adv_eur": 1049541,
-      "weight": 0.1,
-      "selected": true
-    },
-    {
-      "rank": 11,
-      "ticker": "SFQ",
-      "name": "SAF-HOLLAND SE",
-      "ret_12m": 77.88,
-      "mcap_b": 1.148,
-      "adv_eur": 2757386,
       "weight": null,
       "selected": false
     },
     {
       "rank": 12,
-      "ticker": "SGL",
-      "name": "SGL Carbon SE",
-      "ret_12m": 70.92,
-      "mcap_b": 0.567,
-      "adv_eur": 1330619,
+      "ticker": "SFQ",
+      "name": "SAF-HOLLAND SE",
+      "ret_12m": 77.88,
+      "mcap_b": 1.164,
+      "adv_eur": 2757386,
       "weight": null,
       "selected": false
     },
     {
       "rank": 13,
-      "ticker": "MLP",
-      "name": "MLP SE",
-      "ret_12m": 67.64,
-      "mcap_b": 1.237,
-      "adv_eur": 1135103,
+      "ticker": "SGL",
+      "name": "SGL Carbon SE",
+      "ret_12m": 70.92,
+      "mcap_b": 0.589,
+      "adv_eur": 1330619,
       "weight": null,
       "selected": false
     },
     {
       "rank": 14,
-      "ticker": "V6C",
-      "name": "Viscom AG",
-      "ret_12m": 67.14,
-      "mcap_b": 0.062,
-      "adv_eur": 45041,
+      "ticker": "MLP",
+      "name": "MLP SE",
+      "ret_12m": 67.64,
+      "mcap_b": 1.257,
+      "adv_eur": 1135103,
       "weight": null,
       "selected": false
     },
     {
       "rank": 15,
+      "ticker": "V6C",
+      "name": "Viscom AG",
+      "ret_12m": 67.14,
+      "mcap_b": 0.063,
+      "adv_eur": 45041,
+      "weight": null,
+      "selected": false
+    },
+    {
+      "rank": 16,
       "ticker": "VRL",
       "name": "net digital AG",
       "ret_12m": 65.71,
@@ -259,67 +269,67 @@
       "selected": false
     },
     {
-      "rank": 16,
+      "rank": 17,
       "ticker": "YSN",
       "name": "secunet Security Networks AG",
       "ret_12m": 65.53,
-      "mcap_b": 1.857,
+      "mcap_b": 1.889,
       "adv_eur": 4481426,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 17,
+      "rank": 18,
       "ticker": "F3C",
       "name": "SFC Energy AG",
       "ret_12m": 64.5,
-      "mcap_b": 0.341,
+      "mcap_b": 0.343,
       "adv_eur": 1214910,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 18,
+      "rank": 19,
       "ticker": "S92",
       "name": "SMA Solar Technology AG",
       "ret_12m": 62.93,
-      "mcap_b": 1.839,
+      "mcap_b": 1.915,
       "adv_eur": 6526755,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 19,
+      "rank": 20,
       "ticker": "LPK",
       "name": "LPKF Laser & Electronics SE",
       "ret_12m": 56.65,
-      "mcap_b": 0.217,
+      "mcap_b": 0.211,
       "adv_eur": 2353775,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 20,
+      "rank": 21,
       "ticker": "BAYN",
       "name": "Bayer AG",
       "ret_12m": 55.87,
-      "mcap_b": 53.208,
+      "mcap_b": 53.444,
       "adv_eur": 146574807,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 21,
+      "rank": 22,
       "ticker": "DRW8",
       "name": "Draegerwerk AG & Co. KGaA",
       "ret_12m": 55.14,
-      "mcap_b": 1.991,
+      "mcap_b": 1.987,
       "adv_eur": 428354,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 22,
+      "rank": 23,
       "ticker": "RHK",
       "name": "RHON-KLINIKUM AG",
       "ret_12m": 54.89,
@@ -329,82 +339,72 @@
       "selected": false
     },
     {
-      "rank": 23,
+      "rank": 24,
       "ticker": "BKHT",
       "name": "Brockhaus Technologies AG",
       "ret_12m": 52.86,
-      "mcap_b": 0.109,
+      "mcap_b": 0.11,
       "adv_eur": 235856,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 24,
+      "rank": 25,
       "ticker": "IOS",
       "name": "IONOS Group SE",
       "ret_12m": 46.28,
-      "mcap_b": 5.258,
+      "mcap_b": 5.284,
       "adv_eur": 4918392,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 25,
+      "rank": 26,
       "ticker": "GFT",
       "name": "GFT Technologies SE",
       "ret_12m": 46.26,
-      "mcap_b": 0.698,
+      "mcap_b": 0.711,
       "adv_eur": 2020402,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 26,
+      "rank": 27,
       "ticker": "1SXP",
       "name": "SCHOTT Pharma AG & Co. KGaA",
       "ret_12m": 45.29,
-      "mcap_b": 3.155,
+      "mcap_b": 3.208,
       "adv_eur": 1781999,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 27,
+      "rank": 28,
       "ticker": "IFX",
       "name": "Infineon Technologies AG",
       "ret_12m": 43.43,
-      "mcap_b": 62.414,
+      "mcap_b": 65.069,
       "adv_eur": 232058978,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 28,
+      "rank": 29,
       "ticker": "DB1",
       "name": "Deutsche Boerse AG",
       "ret_12m": 43.3,
-      "mcap_b": 52.577,
+      "mcap_b": 53.642,
       "adv_eur": 118699041,
       "weight": null,
       "selected": false
     },
     {
-      "rank": 29,
+      "rank": 30,
       "ticker": "SY1",
       "name": "Symrise AG",
       "ret_12m": 43.12,
-      "mcap_b": 13.038,
+      "mcap_b": 13.245,
       "adv_eur": 37791275,
-      "weight": null,
-      "selected": false
-    },
-    {
-      "rank": 30,
-      "ticker": "ZIL2",
-      "name": "ElringKlinger AG",
-      "ret_12m": 42.38,
-      "mcap_b": 0.399,
-      "adv_eur": 242732,
       "weight": null,
       "selected": false
     }
@@ -414,8 +414,8 @@
       "rank": 1,
       "ticker": "SNG",
       "name": "SINGULUS TECHNOLOGIES AG",
-      "ret_12m": 3254.84,
-      "mcap_b": 0.37,
+      "ret_12m": 3601.61,
+      "mcap_b": 0.408,
       "selected": true
     },
     {
@@ -430,16 +430,16 @@
       "rank": 3,
       "ticker": "JEN",
       "name": "Jenoptik AG",
-      "ret_12m": 97.5,
-      "mcap_b": 2.133,
+      "ret_12m": 98.46,
+      "mcap_b": 2.143,
       "selected": true
     },
     {
       "rank": 4,
       "ticker": "OHB",
       "name": "OHB SE",
-      "ret_12m": 95.95,
-      "mcap_b": 4.226,
+      "ret_12m": 98.36,
+      "mcap_b": 4.278,
       "selected": true
     },
     {
@@ -452,6 +452,14 @@
     },
     {
       "rank": 6,
+      "ticker": "AIXA",
+      "name": "AIXTRON SE",
+      "ret_12m": 92.56,
+      "mcap_b": 3.595,
+      "selected": true
+    },
+    {
+      "rank": 7,
       "ticker": "BEZ",
       "name": "Berentzen-Gruppe AG",
       "ret_12m": 86.36,
@@ -459,87 +467,95 @@
       "selected": true
     },
     {
-      "rank": 7,
-      "ticker": "AIXA",
-      "name": "AIXTRON SE",
-      "ret_12m": 83.88,
-      "mcap_b": 3.433,
-      "selected": true
-    },
-    {
       "rank": 8,
-      "ticker": "BSL",
-      "name": "Basler AG",
-      "ret_12m": 78.12,
-      "mcap_b": 0.757,
+      "ticker": "SFQ",
+      "name": "SAF-HOLLAND SE",
+      "ret_12m": 80.37,
+      "mcap_b": 1.164,
       "selected": true
     },
     {
       "rank": 9,
-      "ticker": "SFQ",
-      "name": "SAF-HOLLAND SE",
-      "ret_12m": 77.9,
-      "mcap_b": 1.148,
+      "ticker": "DHER",
+      "name": "Delivery Hero SE",
+      "ret_12m": 78.59,
+      "mcap_b": 11.961,
       "selected": true
     },
     {
       "rank": 10,
-      "ticker": "DHER",
-      "name": "Delivery Hero SE",
-      "ret_12m": 75.91,
-      "mcap_b": 11.782,
+      "ticker": "BSL",
+      "name": "Basler AG",
+      "ret_12m": 75.21,
+      "mcap_b": 0.745,
       "selected": true
     },
     {
       "rank": 11,
       "ticker": "MLP",
       "name": "MLP SE",
-      "ret_12m": 72.02,
-      "mcap_b": 1.237,
+      "ret_12m": 74.75,
+      "mcap_b": 1.257,
       "selected": false
     },
     {
       "rank": 12,
       "ticker": "VRL",
       "name": "net digital AG",
-      "ret_12m": 69.41,
+      "ret_12m": 70.59,
       "mcap_b": 0.062,
       "selected": false
     },
     {
       "rank": 13,
-      "ticker": "93M1",
-      "name": "MPH Health Care AG",
-      "ret_12m": 65.35,
-      "mcap_b": 0.143,
+      "ticker": "S92",
+      "name": "SMA Solar Technology AG",
+      "ret_12m": 69.12,
+      "mcap_b": 1.915,
       "selected": false
     },
     {
       "rank": 14,
-      "ticker": "YSN",
-      "name": "secunet Security Networks AG",
-      "ret_12m": 63.69,
-      "mcap_b": 1.857,
+      "ticker": "93M1",
+      "name": "MPH Health Care AG",
+      "ret_12m": 68.83,
+      "mcap_b": 0.146,
       "selected": false
     },
     {
       "rank": 15,
-      "ticker": "DRW8",
-      "name": "Draegerwerk AG & Co. KGaA",
-      "ret_12m": 63.32,
-      "mcap_b": 1.991,
+      "ticker": "YSN",
+      "name": "secunet Security Networks AG",
+      "ret_12m": 66.54,
+      "mcap_b": 1.889,
       "selected": false
     },
     {
       "rank": 16,
-      "ticker": "S92",
-      "name": "SMA Solar Technology AG",
-      "ret_12m": 62.38,
-      "mcap_b": 1.839,
+      "ticker": "SGL",
+      "name": "SGL Carbon SE",
+      "ret_12m": 64.79,
+      "mcap_b": 0.589,
       "selected": false
     },
     {
       "rank": 17,
+      "ticker": "DRW8",
+      "name": "Draegerwerk AG & Co. KGaA",
+      "ret_12m": 62.24,
+      "mcap_b": 1.987,
+      "selected": false
+    },
+    {
+      "rank": 18,
+      "ticker": "F3C",
+      "name": "SFC Energy AG",
+      "ret_12m": 61.27,
+      "mcap_b": 0.343,
+      "selected": false
+    },
+    {
+      "rank": 19,
       "ticker": "RHK",
       "name": "RHON-KLINIKUM AG",
       "ret_12m": 61.04,
@@ -547,112 +563,96 @@
       "selected": false
     },
     {
-      "rank": 18,
+      "rank": 20,
       "ticker": "LPK",
       "name": "LPKF Laser & Electronics SE",
-      "ret_12m": 60.8,
-      "mcap_b": 0.217,
-      "selected": false
-    },
-    {
-      "rank": 19,
-      "ticker": "F3C",
-      "name": "SFC Energy AG",
-      "ret_12m": 60.13,
-      "mcap_b": 0.341,
-      "selected": false
-    },
-    {
-      "rank": 20,
-      "ticker": "SGL",
-      "name": "SGL Carbon SE",
-      "ret_12m": 58.63,
-      "mcap_b": 0.567,
+      "ret_12m": 56.08,
+      "mcap_b": 0.211,
       "selected": false
     },
     {
       "rank": 21,
       "ticker": "BAYN",
       "name": "Bayer AG",
-      "ret_12m": 53.87,
-      "mcap_b": 53.208,
+      "ret_12m": 54.55,
+      "mcap_b": 53.444,
       "selected": false
     },
     {
       "rank": 22,
-      "ticker": "ZIL2",
-      "name": "ElringKlinger AG",
-      "ret_12m": 52.13,
-      "mcap_b": 0.399,
+      "ticker": "V6C",
+      "name": "Viscom AG",
+      "ret_12m": 53.28,
+      "mcap_b": 0.063,
       "selected": false
     },
     {
       "rank": 23,
       "ticker": "BKHT",
       "name": "Brockhaus Technologies AG",
-      "ret_12m": 49.53,
-      "mcap_b": 0.109,
+      "ret_12m": 51.42,
+      "mcap_b": 0.11,
       "selected": false
     },
     {
       "rank": 24,
-      "ticker": "V6C",
-      "name": "Viscom AG",
-      "ret_12m": 49.34,
-      "mcap_b": 0.062,
+      "ticker": "EVK",
+      "name": "Evonik Industries AG",
+      "ret_12m": 48.5,
+      "mcap_b": 8.616,
       "selected": false
     },
     {
       "rank": 25,
-      "ticker": "EVK",
-      "name": "Evonik Industries AG",
-      "ret_12m": 47.53,
-      "mcap_b": 8.56,
+      "ticker": "GFT",
+      "name": "GFT Technologies SE",
+      "ret_12m": 47.03,
+      "mcap_b": 0.711,
       "selected": false
     },
     {
       "rank": 26,
-      "ticker": "GFT",
-      "name": "GFT Technologies SE",
-      "ret_12m": 44.31,
-      "mcap_b": 0.698,
+      "ticker": "ZIL2",
+      "name": "ElringKlinger AG",
+      "ret_12m": 45.61,
+      "mcap_b": 0.382,
       "selected": false
     },
     {
       "rank": 27,
       "ticker": "SY1",
       "name": "Symrise AG",
-      "ret_12m": 42.98,
-      "mcap_b": 13.038,
+      "ret_12m": 45.26,
+      "mcap_b": 13.245,
       "selected": false
     },
     {
       "rank": 28,
       "ticker": "1SXP",
       "name": "SCHOTT Pharma AG & Co. KGaA",
-      "ret_12m": 42.76,
-      "mcap_b": 3.155,
+      "ret_12m": 45.15,
+      "mcap_b": 3.208,
       "selected": false
     },
     {
       "rank": 29,
-      "ticker": "IOS",
-      "name": "IONOS Group SE",
-      "ret_12m": 42.0,
-      "mcap_b": 5.258,
+      "ticker": "DB1",
+      "name": "Deutsche Boerse AG",
+      "ret_12m": 43.95,
+      "mcap_b": 53.642,
       "selected": false
     },
     {
       "rank": 30,
-      "ticker": "DB1",
-      "name": "Deutsche Boerse AG",
-      "ret_12m": 41.09,
-      "mcap_b": 52.577,
+      "ticker": "IOS",
+      "name": "IONOS Group SE",
+      "ret_12m": 42.68,
+      "mcap_b": 5.284,
       "selected": false
     }
   ],
-  "yf_tv_top20_overlap": 9,
-  "updated": "2026-12-17",
+  "yf_tv_top20_overlap": 8,
+  "updated": "2026-12-18",
   "is_live": true,
   "not_live_reason": null
 }

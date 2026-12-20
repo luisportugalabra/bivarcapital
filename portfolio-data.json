@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 01:57 UTC",
+  "updated": "2026-12-20 01:46 UTC",
   "strategies": {
     "discretionary": {
       "positions": [
@@ -8,7 +8,7 @@
           "qty": 312.0,
           "price": 576.17,
           "mkt_value": 179765.03,
-          "weight": 17.9
+          "weight": 18.0
         },
         {
           "ticker": "JD",
@@ -41,8 +41,8 @@
         {
           "ticker": "CLNX",
           "qty": 1869.0,
-          "price": 28.52,
-          "mkt_value": 53307.75,
+          "price": 28.36,
+          "mkt_value": 53001.2,
           "weight": 5.3
         },
         {
@@ -76,8 +76,8 @@
         {
           "ticker": "PRX",
           "qty": 910.0,
-          "price": 35.02,
-          "mkt_value": 31867.72,
+          "price": 34.82,
+          "mkt_value": 31684.47,
           "weight": 3.2
         },
         {
@@ -146,8 +146,8 @@
         {
           "ticker": "WISE",
           "qty": 1000.0,
-          "price": 11.95,
-          "mkt_value": 11950.57,
+          "price": 11.93,
+          "mkt_value": 11931.64,
           "weight": 1.2
         },
         {
@@ -172,9 +172,9 @@
           "weight": 0.9
         }
       ],
-      "total_value": 1001626.55,
+      "total_value": 1001117.82,
       "n_positions": 24,
-      "ytd_2026": 6.4
+      "ytd_2026": 6.3
     },
     "vc2": {
       "positions": [
@@ -383,7 +383,7 @@
   "returns": {
     "discretionary": {
       "2025": 46.1,
-      "2026_ytd": 6.4
+      "2026_ytd": 6.3
     },
     "vc2": {
       "2025": 23.1,
@@ -421,6 +421,10 @@
   },
   "activity": [
     {
+      "date": "Dec 20",
+      "text": "Prices updated from market close"
+    },
+    {
       "date": "Dec 19",
       "text": "Prices updated from market close"
     },
@@ -434,10 +438,6 @@
     },
     {
       "date": "Dec 16",
-      "text": "Prices updated from market close"
-    },
-    {
-      "date": "Dec 15",
       "text": "Prices updated from market close"
     }
   ]
