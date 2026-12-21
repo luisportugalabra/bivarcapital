@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tencent Holdings (0700.HK) — Investment Case — Bivar Capital</title>
+<meta name="description" content="Tencent at HK$341: down ~30% in 2026, forward P/E nearly halved to ~10.3x against 8% revenue growth and 35% cloud growth. Stripped of its ~$126B investment portfolio, the core business trades at roughly half of NetEase's multiple.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060608;--card:#0c0c10;--border:#1a1a22;--text:#e8e8ec;--muted:#5a5a68;--secondary:#9898a4;--accent:#c4a265;--green:#4ade80;--red:#f87171;--blue:#60a5fa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
+.container{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+.brand{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:20px}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:400;line-height:1.1;text-align:center}
+h1 .it{font-style:italic;color:var(--accent);display:block;margin-top:4px}
+.lead{font-size:.9rem;color:var(--secondary);max-width:700px;margin:14px auto 0;text-align:center}
+h2{font-family:'DM Serif Display',serif;font-size:1.4rem;font-weight:400;margin:48px 0 8px}
+h3{font-family:'JetBrains Mono',monospace;font-size:.6rem;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);margin:28px 0 10px}
+p{color:var(--secondary);margin-bottom:12px;font-size:.84rem}
+strong{color:var(--text)}
+.divider{height:1px;background:var(--border);margin:40px 0}
+.verdict{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:28px;margin:28px 0;text-align:center}
+.verdict .big{font-family:'DM Serif Display',serif;font-size:clamp(1rem,2.5vw,1.4rem)}
+.verdict .sub{color:var(--muted);font-size:.65rem;margin-top:8px;font-family:'JetBrains Mono',monospace}
+.pos{color:var(--green)}
+.neg{color:var(--red)}
+.neutral{color:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:.7rem;margin:10px 0}
+th{text-align:left;padding:6px 8px;font-family:'JetBrains Mono',monospace;font-size:.52rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-bottom:1px solid var(--border)}
+td{padding:5px 8px;border-bottom:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:.65rem}
+tr:hover{background:var(--card)}
+td.pos{color:var(--green)}
+td.neg{color:var(--red)}
+td.accent{color:var(--accent);font-weight:600}
+.callout{background:var(--card);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0}
+.callout p{margin:0;color:var(--text);font-size:.82rem}
+.callout.green{border-left-color:var(--green)}
+.callout.red{border-left-color:var(--red)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:14px 0}
+.meta-box{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px}
+.meta-box dt{color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:.52rem;text-transform:uppercase;letter-spacing:.1em;margin-top:8px}
+.meta-box dt:first-child{margin-top:0}
+.meta-box dd{color:var(--text);margin:2px 0 0;font-family:'JetBrains Mono',monospace;font-size:.72rem}
+.meta-box .big-num{font-family:'DM Serif Display',serif;font-size:1.6rem;color:var(--accent);display:block;margin-top:4px}
+.scenario-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;margin:8px 0}
+.scenario-box .price{font-family:'DM Serif Display',serif;font-size:2rem;display:block;margin:8px 0}
+.scenario-box .prob{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.52rem;text-transform:uppercase;letter-spacing:.1em;padding:3px 8px;border-radius:4px;margin-bottom:10px}
+.tag.buy{background:rgba(74,222,128,.1);color:var(--green);border:1px solid rgba(74,222,128,.2)}
+.tag.risk{background:rgba(248,113,113,.1);color:var(--red);border:1px solid rgba(248,113,113,.2)}
+.tag.neutral{background:rgba(96,165,250,.1);color:var(--blue);border:1px solid rgba(96,165,250,.2)}
+.footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);text-align:center}
+.footer p{font-size:.55rem;color:var(--muted);font-family:'JetBrains Mono',monospace}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(6,6,8,0.92);backdrop-filter:blur(16px);border-bottom:1px solid #1a1a22;padding:14px 0}
+.site-header .hw{max-width:980px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center}
+.site-header .hl{font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#e8e8ec;text-decoration:none}
+.site-header nav a{font-family:'JetBrains Mono',monospace;font-size:.6rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#5a5a68;text-decoration:none;margin-left:24px}
+.site-header nav a.accent{color:#c4a265}
+.risk-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.risk-item:last-child{border-bottom:none}
+.risk-num{font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--border);flex-shrink:0;width:28px}
+.risk-body p{margin-bottom:0;font-size:.82rem}
+.risk-body strong{font-size:.82rem}
+.catalyst-row{display:grid;grid-template-columns:1fr 1fr 80px;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:.72rem;font-family:'JetBrains Mono',monospace}
+.catalyst-row:first-child{font-size:.52rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.catalyst-row .impact-high{color:var(--green)}
+.catalyst-row .impact-med{color:var(--accent)}
+.sensitivity{overflow-x:auto;margin:16px 0}
+.sensitivity table td:first-child{color:var(--muted)}
+.sensitivity table td.highlight{background:rgba(196,162,101,.08);color:var(--accent);font-weight:600}
+.stack-box{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:18px 20px;margin:14px 0}
+.stack-row{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--border);font-family:'JetBrains Mono',monospace;font-size:.72rem}
+.stack-row:last-child{border-bottom:none;padding-top:12px}
+.stack-row .label{color:var(--secondary)}
+.stack-row .val{color:var(--text);font-weight:600}
+.stack-row.total .val{color:var(--accent);font-size:.9rem}
+@media(max-width:700px){.two-col,.three-col{grid-template-columns:1fr}.catalyst-row{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="hw">
+    <a href="/" class="hl">Bivar Capital</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/strategies.html">Equities</a><a href="/crypto.html">Crypto</a>
+      <a href="/about.html">About</a><a href="#" id="nav-signin" class="accent">Sign In</a><a href="#" onclick="event.preventDefault();var t=this;if(t.dataset.busy)return;t.dataset.busy='1';var o=t.textContent;t.textContent='Coming Soon';t.style.opacity='.6';setTimeout(function(){t.textContent=o;t.style.opacity='1';delete t.dataset.busy;},1600);" id="nav-signup" style="background:var(--accent,#c4a265);color:#060608;padding:6px 14px;border-radius:5px;font-weight:700;font-size:0.6rem;margin-left:12px;text-decoration:none">Get Access</a><span id="nav-user" style="display:none;margin-left:16px;padding-left:16px;border-left:1px solid #1a1a22"><span id="nav-email" style="font-size:.6rem;color:#5a5a68"></span><a href="#" id="nav-signout" style="font-size:.6rem;color:#f87171;margin-left:12px;text-decoration:none">Sign Out</a></span></nav>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="brand">Bivar Capital &mdash; Investment Research &mdash; December 2026</div>
+
+  <h1>Tencent Holdings (HKEX: 0700 / OTC: TCEHY)<span class="it">The multiple panicked. The business didn't.</span></h1>
+
+  <p class="lead">
+    Tencent is down roughly 30% in 2026 and sitting near a 52-week low, but revenue is still growing
+    8% a year, cloud is up 35%, and its AI assistant just hit a $500M+ run-rate in months. Almost the
+    entire move is multiple compression — forward P/E nearly halved from ~18&times; to ~10&times; — on two
+    fears: unproven AI-capex returns and ByteDance's Doubao pulling engagement away. The Street hasn't
+    capitulated: consensus target implies ~80% upside from here.
+  </p>
+
+  <div class="divider"></div>
+
+  <h3>Snapshot &mdash; December 2026</h3>
+  <div class="three-col">
+    <div class="meta-box">
+      <dt>Price</dt>
+      <dd class="big-num">HK$341</dd>
+      <dt>Market Cap</dt>
+      <dd>~HK$3.07T (~$393B)</dd>
+      <dt>52-Week Range</dt>
+      <dd class="neg">HK$333 &ndash; HK$639</dd>
+      <dt>2026 YTD</dt>
+      <dd class="neg">~&minus;30%</dd>
+    </div>
+    <div class="meta-box">
+      <dt>Trailing P/E</dt>
+      <dd>11.3&times;</dd>
+      <dt>Forward P/E</dt>
+      <dd class="neg">~10.3&times; <span style="color:var(--muted)">(was ~18&times; in Jan 2026)</span></dd>
+      <dt>Dividend</dt>
+      <dd>HK$5.30/sh (1.56%)</dd>
+      <dt>2026 Buyback</dt>
+      <dd>~HK$40B+ <span style="color:var(--muted)">(vs HK$112B in 2024)</span></dd>
+    </div>
+    <div class="meta-box">
+      <dt>Q3 2026 Revenue</dt>
+      <dd>&yen;207.3B (+8% YoY)</dd>
+      <dt>Cloud Growth</dt>
+      <dd class="pos">+35% YoY</dd>
+      <dt>Op. Capex (Q3)</dt>
+      <dd class="neg">&yen;63.6B (+257% YoY)</dd>
+      <dt>Consensus Target</dt>
+      <dd class="accent">HK$609 <span style="color:var(--muted)">(+80%)</span></dd>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>The Thesis</h2>
+
+  <p>Strip out the AI-spending story and Tencent's 2026 is unremarkable in a good way: revenue up 8% YoY in Q3 to <strong>&yen;207.3B</strong>, Marketing Services up 19% on AI-driven ad targeting, domestic gaming reaccelerating (+11% YoY on Honor of Kings and Delta Force), and WeChat/Weixin still growing past <strong>1.4 billion</strong> monthly users. None of that explains a stock sitting near its 52-week low, down roughly 30% for the year.</p>
+
+  <p>What explains it is the multiple. Forward P/E has gone from roughly <strong>18&times; at the start of 2026 to about 10.3&times; now</strong> — almost a halving — as the market re-prices two specific worries: whether AI infrastructure capex (operating capex payments of &yen;63.6B in Q3 alone, up 257% YoY) will earn a return anywhere near what Tencent's gaming and advertising businesses historically generated, and whether standalone AI chatbots — ByteDance's Doubao in particular — pull engagement and ad dollars out of the WeChat ecosystem. Both are legitimate, multi-year questions. Neither has actually shown up in the revenue line yet.</p>
+
+  <div class="callout">
+    <p><strong>A nearly 50% de-rating against 8% revenue growth is a sentiment move, not a fundamentals move.</strong> Management says cash capex is now at or near its peak for this cycle, fluctuating around that level through 2027 before declining. If that guidance holds even roughly, the market is pricing a worse AI-spending outcome than the company itself is guiding to.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>Q3 2026 &mdash; Segment Detail</h2>
+
+  <table>
+    <tr><th>Segment</th><th>Revenue</th><th>YoY Growth</th><th>Driver</th></tr>
+    <tr>
+      <td><strong>Value-Added Services</strong></td>
+      <td>&yen;98.0B</td>
+      <td class="pos">+3%</td>
+      <td>Domestic games +11% (Delta Force, Honor of Kings) offset by international games &minus;9% (Supercell high base)</td>
+    </tr>
+    <tr>
+      <td><strong>Marketing Services</strong></td>
+      <td>&yen;43.0B</td>
+      <td class="pos">+19%</td>
+      <td>AI-driven ad targeting, Video Accounts engagement</td>
+    </tr>
+    <tr>
+      <td><strong>Fintech &amp; Business Services</strong></td>
+      <td>&yen;64.0B</td>
+      <td class="pos">+9%</td>
+      <td>Cloud +35% YoY &mdash; AI/GPU rental and model-as-a-service demand</td>
+    </tr>
+    <tr>
+      <td><strong>Total</strong></td>
+      <td class="accent">&yen;207.3B</td>
+      <td class="accent">+8%</td>
+      <td>Non-IFRS net profit &minus;6% YoY to ~&yen;67B &mdash; the capex, not the top line, is the drag</td>
+    </tr>
+  </table>
+
+  <div class="callout red">
+    <p><strong>The AI bill, in one number:</strong> operating capex payments hit &yen;63.6B in Q3 &mdash; up 257% YoY &mdash; as Tencent scales its Hunyuan ("Hy") model family, WorkBuddy inference capacity, and external cloud/GPU demand. Non-IFRS net profit fell 6% YoY despite the revenue beat because that spend is being expensed and depreciated faster than the new AI products are monetizing. Buybacks have been cut hard to fund it &mdash; from HK$112B in 2024 to roughly HK$40B so far in 2026, against a freshly authorized 10% (911.8M-share) repurchase mandate. Management's own framing: cash capex is now near peak, expected to hold near that level through 2027, then ease.</p>
+  </div>
+
+  <h3>What's Actually Working</h3>
+  <p><strong>WorkBuddy</strong>, Tencent's AI assistant, crossed a <strong>$500M+ annualized revenue run-rate</strong> (last-7-days basis) and 10M+ daily active users within months — already more than double what Tencent Meeting generates after seven years on the market — and is reportedly the largest customer for nearly every open-weight model built in China. <strong>Cloud</strong> revenue grew 35% YoY on model-as-a-service demand scaling faster than the headline number. <strong>Domestic gaming</strong> grew 11% YoY, pushing back on the "Tencent gaming is ex-growth" narrative that partly justified the multiple compression. And Tencent is actively de-risking its AI supply chain, shifting Nvidia-earmarked budget toward Chinese chipmakers — reducing exposure to any future tightening of US export controls.</p>
+
+  <div class="divider"></div>
+
+  <h2>Sum-of-the-Parts &mdash; What Are You Actually Paying for the Core Business?</h2>
+
+  <p>Tencent's headline P/E (~11&times;) is a less clean number than it looks. It divides the full market cap &mdash; which includes a large, actively-traded investment portfolio &mdash; by an IFRS net profit figure that itself includes investment-related gains and losses below the operating-profit line. Both sides of that ratio are contaminated by the portfolio, which makes "11&times; vs. a 26&times; historical average" an easy but imprecise way to say "cheap." Stripping the portfolio out of both sides gives a cleaner read on what the market is actually charging for the operating business.</p>
+
+  <h3>The Portfolio, As Disclosed (30 Sep 2026)</h3>
+  <table>
+    <tr><th>Item</th><th>RMB</th><th>~USD</th><th>Note</th></tr>
+    <tr>
+      <td><strong>Listed investee companies</strong> (fair value)</td>
+      <td>&yen;505.4B</td>
+      <td>~$70.7B</td>
+      <td>Up from &yen;487.2B at 30 Jun &mdash; still appreciating</td>
+    </tr>
+    <tr>
+      <td><strong>Unlisted investee companies</strong> (carrying value)</td>
+      <td>&yen;397.2B</td>
+      <td>~$55.6B</td>
+      <td>Up from &yen;387.9B at 30 Jun; includes Epic Games, Discord and others, not itemized by Tencent</td>
+    </tr>
+    <tr>
+      <td><strong>Total investment portfolio</strong></td>
+      <td class="accent">&yen;902.6B</td>
+      <td class="accent">~$126.3B</td>
+      <td>~32% of the current market cap</td>
+    </tr>
+    <tr>
+      <td><strong>Net cash / (debt)</strong></td>
+      <td class="neg">&minus;&yen;13.7B</td>
+      <td class="neg">~&minus;$1.9B</td>
+      <td>Flipped from +&yen;58.2B net cash at 30 Jun &mdash; AI capex and prepayments outweighed &yen;8.4B of net divestment proceeds</td>
+    </tr>
+  </table>
+
+  <p>Of the listed portion, the identifiable pieces are PDD Holdings (~13.8% stake, ~$19.1B), Sea Limited (~18.5%, non-voting, ~$7.8B), and a shrinking Kuaishou position (cut from 15.68% to 9.37% in 2026, ~$1.1B remaining). Tencent fully exited Meituan and JD.com in January 2026 and is winding down Bilibili toward near-zero. These named stakes total well under the disclosed $70.7B of listed holdings &mdash; the gap is other listed positions Tencent does not break out by name, which we have not attempted to reconstruct.</p>
+
+  <h3>Backing the Portfolio Out of the Price</h3>
+  <div class="stack-box">
+    <div class="stack-row"><span class="label">Market cap (HK$341/sh)</span><span class="val">~$393B</span></div>
+    <div class="stack-row"><span class="label">&minus; Investment portfolio</span><span class="val neg">&minus;$126.3B</span></div>
+    <div class="stack-row total"><span class="label">= Implied core business value</span><span class="val">~$267B</span></div>
+  </div>
+
+  <p>On a per-share basis, roughly <strong>HK$110 of the HK$341 price</strong> (~32%) is the investment portfolio, leaving about <strong>HK$231</strong> as what the market is actually charging for the operating business &mdash; WeChat, gaming, advertising, fintech and cloud combined.</p>
+
+  <h3>What That HK$231 Buys You</h3>
+  <p>Non-IFRS operating profit in Q3 was &yen;68.1B (&minus;6% YoY on AI spend; &yen;83.3B, +8% YoY, excluding new AI products specifically). Annualizing the reported figure (&times;4, a rough approximation rather than a trailing-twelve-month figure) gives roughly <strong>$38B/year</strong> of core operating profit, against the ~$267B of implied core value above &mdash; an EV/EBIT of roughly <strong>7&times;</strong>.</p>
+
+  <p>A second cut, stripping out non-operating investment effects entirely: net profit attributable to shareholders was &yen;63.6B in Q3; removing the small (&minus;&yen;543M) "other gains/losses" line embedded inside operating profit and annualizing gives roughly <strong>$35.9B/year</strong> of "clean" profit. Divided into the ~$267B of core value, that's roughly <strong>7.4&times;</strong>. A third, stricter cut that also excludes the larger non-operating items below the operating-profit line &mdash; &yen;10.1B of net gains from investments and &yen;4.5B of share-of-profit from associates, both of which are genuine portfolio effects, not operations &mdash; brings annualized clean core profit down to roughly $28.9B and the multiple up to roughly <strong>9.3&times;</strong>.</p>
+
+  <div class="sensitivity">
+    <table>
+      <tr><th>Method</th><th>Core EV</th><th>Annualized Core Profit</th><th>Implied Multiple</th></tr>
+      <tr>
+        <td>Non-IFRS operating profit (incl. AI drag)</td>
+        <td>~$267B</td>
+        <td>~$38B</td>
+        <td class="accent highlight">~7.0&times;</td>
+      </tr>
+      <tr>
+        <td>Net profit, ex "other gains" line only</td>
+        <td>~$267B</td>
+        <td>~$35.9B</td>
+        <td class="accent highlight">~7.4&times;</td>
+      </tr>
+      <tr>
+        <td>Net profit, ex all investment-related items</td>
+        <td>~$267B</td>
+        <td>~$28.9B</td>
+        <td class="accent highlight">~9.3&times;</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="callout">
+    <p><strong>Three different ways of cutting out the portfolio land in the same 7&ndash;9&times; neighborhood</strong> &mdash; which is reassuring precisely because it means the conclusion isn't an artifact of how aggressively you strip out investment noise. However you slice it, the market is charging roughly half of what it charges for NetEase's core business (~12&times; EV/EBIT) and well under half the ~15&ndash;16&times; the Chinese internet sector trades at on average, for a Tencent operating business that is still growing revenue 8% and cloud 35%. The portfolio (~32% of the price) is, in effect, coming along for free at today's price &mdash; you aren't paying a growth multiple for it, you're paying roughly its disclosed fair/carrying value.</p>
+  </div>
+
+  <p style="font-size:.7rem;color:var(--muted)">Caveats: the $126.3B portfolio figure nets listed fair value against unlisted carrying value, which under-states true economic value if the unlisted book (Epic Games, Discord, etc.) is worth more than cost-plus-adjustments on the balance sheet. All RMB&rarr;USD conversions above use an assumed rate of ~7.15, not a sourced spot rate for this specific date. The &times;4 annualization of a single quarter is a simplification, not a trailing-twelve-month calculation &mdash; and since Q3's AI capex load was unusually heavy even by 2026's standards, this approach likely understates normalized core profit (making the "true" multiple cheaper than shown, not more expensive). None of the three multiples above are official company-reported figures; all are derived from the disclosed line items above and were cross-checked against Tencent's own Q3 2026 income statement for internal consistency.</p>
+
+  <div class="divider"></div>
+
+  <h2>The Competitive Threat &mdash; Doubao and the Engagement Question</h2>
+
+  <p>The second bear argument, distinct from capex ROIC, is that standalone AI chatbots — ByteDance's Doubao above all — could pull time, attention, and eventually ad dollars away from WeChat/QQ, the distribution layer underneath almost everything Tencent monetizes. This is the harder question to resolve with a single quarter of data: WeChat's 1.4B MAU base hasn't cracked, and WorkBuddy's own trajectory (10M+ DAU, largest AI app in China by token consumption per some trackers) suggests Tencent is not simply ceding the AI-assistant category domestically. But Doubao's distribution advantage inside ByteDance's own ecosystem (Douyin, Toutiao) is real, and this is a multi-year share battle, not a thesis that resolves cleanly either way in the near term.</p>
+
+  <div class="divider"></div>
+
+  <h2>Bull Case</h2>
+
+  <h3>1 &mdash; The de-rating has outrun the fundamentals</h3>
+  <p>An ~8-point forward-P/E compression (18&times; to ~10&times;) against 8% revenue growth and 35% cloud growth is a sentiment re-rating, not a business deterioration. Multiples that move faster than fundamentals tend to mean-revert once the specific fear either resolves or simply stops getting worse.</p>
+
+  <h3>2 &mdash; The core business is priced at roughly half of NetEase's multiple</h3>
+  <p>Stripping out the $126.3B investment portfolio, the operating business trades at ~7&ndash;9&times; core profit across three different ways of measuring it, against NetEase's ~12&times; and a sector average near 15&ndash;16&times;. The portfolio comes along essentially for free at today's price.</p>
+
+  <h3>3 &mdash; AI monetization already has a revenue trail, not just a capex story</h3>
+  <p>WorkBuddy's run-rate crossing $500M in months, cloud at +35%, and model-as-a-service revenue scaling faster than the segment average are early, real evidence against the "capex with no payoff" bear case — this isn't a promise, it's already inside the Fintech & Business Services line.</p>
+
+  <h3>4 &mdash; Management says capex is at or near peak</h3>
+  <p>If cash capex holds near its current level through 2027 and then declines as guided, the FCF pressure markets are pricing as a structural feature is actually a 18-24 month phenomenon. The market's current multiple implies far less confidence in that guidance than the company itself has expressed.</p>
+
+  <h3>5 &mdash; Domestic gaming is reaccelerating, and the regulatory backdrop is the most permissive in years</h3>
+  <p>+11% YoY domestic games growth (Delta Force, Honor of Kings) undercuts the "ex-growth gaming" narrative. China approved 1,978 games through the first 11 months of 2026 — already more than all of 2025 (1,676 domestic + 96 imported) — the opposite of the punitive-regulation setup that hit the stock in late 2023.</p>
+
+  <h3>6 &mdash; The buyback is unusually cheap capital deployment right now</h3>
+  <p>Repurchasing shares at 10-11&times; earnings against a stock that traded at 18-26&times; for most of the past decade is far more accretive per dollar than the buybacks executed in 2024-2025. A fresh 10% repurchase mandate (911.8M shares) gives management room to lean in if conviction holds.</p>
+
+  <h3>7 &mdash; Sell-side consensus hasn't capitulated</h3>
+  <p>Average analyst target of roughly HK$609 implies ~80% upside from HK$341. DBS (HK$580, Buy) and UOB Kay Hian (HK$500, Buy, reiterated Dec 4) are both well above spot even after the entire 2026 de-rating — the Street is treating this as a multiple problem, not an earnings-power problem.</p>
+
+  <div class="divider"></div>
+
+  <h2>Risks</h2>
+
+  <div class="risk-item">
+    <div class="risk-num">01</div>
+    <div class="risk-body">
+      <strong>The Doubao/engagement threat is a real multi-year question, not sentiment noise</strong>
+      <p>If standalone AI assistants structurally shift time and ad dollars away from the WeChat ecosystem, no amount of Tencent-side capex guarantees it gets recaptured. This won't resolve inside one or two quarters, and WeChat's MAU holding up doesn't by itself settle the engagement-share question.</p>
+    </div>
+  </div>
+
+  <div class="risk-item">
+    <div class="risk-num">02</div>
+    <div class="risk-body">
+      <strong>"Capex at peak" is guidance, not a guarantee</strong>
+      <p>Nearly every company in this AI infrastructure cycle has said something similar; if Tencent's peak slips into 2027-2028 rather than holding flat, the FCF pressure and multiple compression the market is pricing today could simply be an early read on a longer cycle, not an overreaction.</p>
+    </div>
+  </div>
+
+  <div class="risk-item">
+    <div class="risk-num">03</div>
+    <div class="risk-body">
+      <strong>ROIC on AI infrastructure is genuinely unproven</strong>
+      <p>The core sell-side worry (Morgan Stanley's framing: an "AI spending reset") is that this capex could earn structurally lower returns than Tencent's historical capital allocation into gaming and advertising. One strong WorkBuddy quarter is encouraging, not proof — this is a multi-year return-on-capital question that a single data point cannot resolve.</p>
+    </div>
+  </div>
+
+  <div class="risk-item">
+    <div class="risk-num">04</div>
+    <div class="risk-body">
+      <strong>The cheap-core-multiple argument assumes the portfolio is worth its stated value</strong>
+      <p>The sum-of-the-parts read above only works if the $126.3B portfolio is actually realizable near its disclosed fair/carrying value. Unlisted holdings in particular (Epic Games, Discord, ~$55.6B combined) are carried at values Tencent itself sets, not market prices — a markdown there would make the "cheap core" look less cheap without the operating business changing at all.</p>
+    </div>
+  </div>
+
+  <div class="risk-item">
+    <div class="risk-num">05</div>
+    <div class="risk-body">
+      <strong>International games are genuinely declining, not just facing a tough comp</strong>
+      <p>Management's framing (&minus;9% YoY, -4% constant currency, "high base from Supercell") is the optimistic read. A string of further declines next quarter would test whether this is a comp issue or the start of actual competitive erosion in Tencent's international gaming portfolio.</p>
+    </div>
+  </div>
+
+  <div class="risk-item">
+    <div class="risk-num">06</div>
+    <div class="risk-body">
+      <strong>China gaming/AI regulation is cyclical, not retired</strong>
+      <p>The benign 2026 approval environment is real, but the December 2023 NPPA draft rules — which wiped roughly $80B off Tencent and NetEase's combined market value in a single session before being retracted — show how fast sentiment can reverse on a single proposal. Nothing structurally prevents a repeat, on gaming monetization rules or on AI/data governance.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>Valuation</h2>
+
+  <h3>The De-Rating, Measured Three Ways</h3>
+  <div class="sensitivity">
+    <table>
+      <tr><th>Measure</th><th>Read</th><th>Context</th></tr>
+      <tr>
+        <td><strong>Forward P/E vs. start of 2026</strong></td>
+        <td class="accent highlight">~10.3&times; vs. ~18&times;</td>
+        <td>~43% de-rating in under a year against +8% revenue growth</td>
+      </tr>
+      <tr>
+        <td><strong>Spot vs. consensus target</strong></td>
+        <td class="accent highlight">HK$339 vs. ~HK$609 avg.</td>
+        <td>~80% implied upside; Street hasn't capitulated on the name</td>
+      </tr>
+      <tr>
+        <td><strong>Core business EV/EBIT (ex-portfolio)</strong></td>
+        <td class="accent highlight">~7&ndash;9&times;</td>
+        <td>vs. NetEase ~12&times; and sector ~15&ndash;16&times; &mdash; see Sum-of-the-Parts above</td>
+      </tr>
+    </table>
+  </div>
+
+  <p>None of these three cuts is a precise fair-value model — consensus targets lag, and the core-multiple calculation depends on how cleanly you strip portfolio effects out of profit. But directionally they agree: the market is pricing a materially worse AI-spending and competitive outcome than either sell-side consensus or Tencent's own guidance implies, on a business whose actual revenue and cloud growth accelerated this year, not decelerated, and whose operating business specifically is priced at roughly half of its closest domestic peer.</p>
+
+  <div class="divider"></div>
+
+  <h2>Three-Year Price Scenarios</h2>
+  <p style="text-align:center;color:var(--muted);font-size:.75rem;font-family:'JetBrains Mono',monospace;margin-bottom:4px">Reference price: HK$339.20 (fwd EPS &asymp; HK$32.93 @ 10.3&times;) &nbsp;|&nbsp; Horizon: ~2029</p>
+
+  <p style="font-size:.75rem;max-width:720px;margin:0 auto 16px">Each case below is built the same way &mdash; EPS CAGR (earnings growth, net of the buyback's ~1.5%/yr share-count reduction) compounded for three years, times an exit forward P/E &mdash; so growth and re-rating aren't being counted twice. The multiple used here is the <strong>consolidated</strong> forward P/E (price &divide; EPS), not the core-business EV/EBIT from the Sum-of-the-Parts section above, which strips the investment portfolio out and is naturally lower.</p>
+
+  <div class="sensitivity">
+    <table>
+      <tr><th>Scenario</th><th>EPS CAGR</th><th>2029 EPS</th><th>Exit Fwd P/E</th><th>Price</th><th>Return</th></tr>
+      <tr>
+        <td><strong>Bull</strong></td>
+        <td>~12%/yr</td>
+        <td>~HK$46.2</td>
+        <td class="accent highlight">10.3&times; &rarr; ~17&times;</td>
+        <td>HK$787</td>
+        <td class="pos">+132%</td>
+      </tr>
+      <tr>
+        <td><strong>Base</strong></td>
+        <td>~7.5%/yr</td>
+        <td>~HK$40.9</td>
+        <td class="accent highlight">10.3&times; &rarr; ~12.5&times;</td>
+        <td>HK$510</td>
+        <td class="pos">+50%</td>
+      </tr>
+      <tr>
+        <td><strong>Bear</strong></td>
+        <td>~0%/yr</td>
+        <td>~HK$32.9</td>
+        <td class="accent highlight">10.3&times; &rarr; ~8&times;</td>
+        <td>HK$260</td>
+        <td class="neg">&minus;23%</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="three-col">
+
+    <div class="scenario-box">
+      <span class="tag buy">Bull Case</span>
+      <span class="price pos">HK$787</span>
+      <span class="prob">+132% &nbsp;|&nbsp; probability ~30%</span>
+      <p style="margin-top:12px;font-size:.78rem">Revenue grows ~9-10%/yr as AI monetization scales further (WorkBuddy, cloud, enterprise AI) and domestic gaming sustains double-digit growth; capex peaks roughly as guided and margin starts recovering as it eases into 2027-28, pushing EPS growth (~12%/yr, including the buyback) above revenue growth. The Doubao threat is clearly contained. Unlike the Base Case (guidance merely met), here the guidance is <strong>beaten</strong>, and sentiment recovers most of the way back to where it stood before 2026's AI-capex scare: forward P/E re-rates from 10.3&times; to ~17&times;, close to the ~18&times; the stock traded at as recently as January 2026.</p>
+    </div>
+
+    <div class="scenario-box">
+      <span class="tag neutral">Base Case</span>
+      <span class="price neutral">HK$510</span>
+      <span class="prob">+50% &nbsp;|&nbsp; probability ~45%</span>
+      <p style="margin-top:12px;font-size:.78rem">Revenue keeps growing mid-single to low-double digits (roughly today's trend); capex peaks and eases <strong>as management has already guided</strong> &mdash; not a bull surprise, just the company's own central case playing out &mdash; so margin stabilizes and EPS grows with revenue (~7.5%/yr) rather than lagging it. No major regulatory shock; Doubao neither resolves cleanly nor does lasting damage. Forward P/E recovers from 10.3&times; to ~12.5&times; &mdash; essentially back toward where the stock traded in mid-2026, before Q3's capex-specific shock, not a re-rating beyond that.</p>
+    </div>
+
+    <div class="scenario-box">
+      <span class="tag risk">Bear Case</span>
+      <span class="price neg">HK$260</span>
+      <span class="prob">-23% &nbsp;|&nbsp; probability ~25%</span>
+      <p style="margin-top:12px;font-size:.78rem">Capex "peak" slips further out, Doubao/ByteDance keeps taking engagement and ad share, and a renewed regulatory scare (gaming monetization or AI/data governance) hits sentiment again. Revenue growth slows and margin erosion roughly offsets the buyback, leaving EPS flat. Forward P/E compresses further, from 10.3&times; to ~8&times;.</p>
+    </div>
+
+  </div>
+
+  <p style="font-size:.7rem;color:var(--muted)">Assumptions, not forecasts: EPS CAGR blends an assumed revenue-growth range with a margin trajectory and a constant ~1.5%/yr share-count reduction from the current buyback pace (~HK$40-60B/yr against a ~$393B market cap). The Base Case deliberately assumes management's own stated capex-peak guidance is simply met, no more and no less &mdash; margin stabilizes rather than expanding further, and the multiple recovers only toward where the stock traded in mid-2026 (~HK$456 in July), not beyond it. Treating "guidance is met" as a Bull-only outcome would understate the Base Case; the Bull Case instead requires AI monetization and margin to beat that guidance, not just meet it. The Bear Case's own magnitude (-23%) is worth stress-testing too: Tencent fell over 70% during the 2021-22 regulatory crackdown and dropped as much as 16% in a single session on the December 2023 NPPA proposal alone, so a scenario combining a fresh regulatory shock, a stalled capex peak, and real Doubao share loss could plausibly be more severe than HK$260 if all three genuinely converge &mdash; this Bear Case is closer to "things stay soft" than to a true crisis re-run.</p>
+
+  <div class="divider"></div>
+
+  <h2>Catalysts to Watch</h2>
+
+  <div class="catalyst-row">
+    <div>Catalyst</div><div>What to Watch</div><div>Impact</div>
+  </div>
+  <div class="catalyst-row">
+    <div>Q4/FY2026 results (~March 2027)</div>
+    <div>Whether capex actually peaks as guided; FCF trend; WorkBuddy and cloud monetization trajectory</div>
+    <div class="impact-high">High</div>
+  </div>
+  <div class="catalyst-row">
+    <div>WorkBuddy user and revenue growth</div>
+    <div>Continued run-rate scaling vs. a plateau would be the clearest read on AI-capex payoff</div>
+    <div class="impact-high">High</div>
+  </div>
+  <div class="catalyst-row">
+    <div>Doubao / ByteDance engagement data</div>
+    <div>Any sign of WeChat usage or ad-share erosion tied to standalone AI chatbots</div>
+    <div class="impact-high">High</div>
+  </div>
+  <div class="catalyst-row">
+    <div>Pace/pricing of portfolio sales (Kuaishou, Bilibili, etc.)</div>
+    <div>Whether disposals realize at or above disclosed carrying/fair values, validating the sum-of-the-parts framing</div>
+    <div class="impact-med">Medium</div>
+  </div>
+  <div class="catalyst-row">
+    <div>China gaming approvals &amp; new NPPA rule proposals</div>
+    <div>2026's permissive approval pace continuing, or any repeat of the Dec-2023-style monetization-rule scare</div>
+    <div class="impact-med">Medium</div>
+  </div>
+  <div class="catalyst-row">
+    <div>US export-control policy on AI chips</div>
+    <div>Pace of Tencent's shift toward Chinese chipmakers and any tightening/loosening of Nvidia-class GPU access</div>
+    <div class="impact-med">Medium</div>
+  </div>
+  <div class="catalyst-row">
+    <div>International games trend</div>
+    <div>Whether the &minus;9% YoY decline reverses once the Supercell/Dying Light comp rolls off</div>
+    <div class="impact-med">Medium</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>Verdict</h2>
+
+  <div class="verdict">
+    <span class="tag buy" style="margin-bottom:16px">BUY</span>
+    <p class="big">A ~43% forward-multiple de-rating against 8% revenue growth and 35% cloud growth is a fear trade, not a fundamentals trade — and the core operating business, once you strip out the investment portfolio, is priced at roughly half of NetEase's multiple.</p>
+    <p style="max-width:640px;margin:16px auto 0;color:var(--secondary);font-size:.84rem">The bear case is real — AI-capex ROIC is genuinely unproven, Doubao's engagement threat is a legitimate multi-year question, international games are softer than management's "high base" framing admits, and China's regulatory mood has reversed fast before. But none of that shows up yet in the numbers that matter most: revenue, cloud, and domestic gaming all accelerated in Q3, WorkBuddy went from nothing to a $500M+ run-rate in months, and management itself is guiding to capex near its peak. Strip the ~$126B investment portfolio out of the market cap and the operating business trades at roughly 7-9&times; core profit across three different ways of measuring it — against NetEase at ~12&times; and the sector at ~15-16&times;. At that level, and with sell-side consensus still roughly 80% above spot, this reads as a stock priced for a worse AI-spending outcome than either the company, the Street, or a sum-of-the-parts breakdown of its own balance sheet is actually forecasting.</p>
+    <p class="sub">Price Scenario Range: HK$260 (bear) &mdash; HK$510 (base) &mdash; HK$787 (bull) &nbsp;|&nbsp; Entry: HK$339.20</p>
+  </div>
+
+  <div class="footer">
+    <p>BIVAR CAPITAL — INVESTMENT RESEARCH — DECEMBER 2026<br>
+    NOT INVESTMENT ADVICE. DATA FROM TENCENT Q3 2026 RESULTS AND EARNINGS CALL TRANSCRIPTS, COMPANY INVESTOR RELATIONS FILINGS, STOCKANALYSIS.COM MARKET DATA, AND PUBLICLY REPORTED ANALYST ACTIONS (DBS, UOB KAY HIAN, MORGAN STANLEY) AS OF DEC 21, 2026. AUTHOR MAY HOLD POSITIONS.</p>
+  </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script><script src="/auth.js?v=2"></script></body>
+</html>
