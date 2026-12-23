@@ -1,7 +1,7 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-22",
-  "ytd_2026": 6.3,
+  "updated": "2026-12-23",
+  "ytd_2026": 5.7,
   "regime": "momentum",
   "currency": "EUR",
   "dax": 25787.0,
@@ -12,20 +12,20 @@
       "name": "SINGULUS TECHNOLOGIES AG",
       "entry_date": "2026-09-01",
       "entry_price": 7.98,
-      "current_price": 44.0,
+      "current_price": 44.2,
       "weight": 0.1,
-      "return_pct": 451.38,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": 453.88,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "M7U",
       "name": "Nynomic AG",
       "entry_date": "2026-10-01",
       "entry_price": 25.5,
-      "current_price": 24.8,
+      "current_price": 23.5,
       "weight": 0.1,
-      "return_pct": -2.75,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": -7.84,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "A1OS",
@@ -35,17 +35,17 @@
       "current_price": 79.4,
       "weight": 0.1,
       "return_pct": -1.0,
-      "entry_price_split_checked": "2026-12-22"
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "DHER",
       "name": "Delivery Hero SE",
       "entry_date": "2026-12-10",
       "entry_price": 37.7,
-      "current_price": 38.9,
+      "current_price": 38.8,
       "weight": 0.1,
-      "return_pct": 3.18,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": 2.92,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "NF4",
@@ -55,57 +55,57 @@
       "current_price": 84.5,
       "weight": 0.1,
       "return_pct": 4.32,
-      "entry_price_split_checked": "2026-12-22"
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "JEN",
       "name": "Jenoptik AG",
       "entry_date": "2026-09-01",
       "entry_price": 39.0,
-      "current_price": 37.2,
+      "current_price": 36.88,
       "weight": 0.1,
-      "return_pct": -4.62,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": -5.44,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "BEZ",
       "name": "Berentzen-Gruppe AG",
       "entry_date": "2026-12-10",
       "entry_price": 6.64,
-      "current_price": 6.6,
+      "current_price": 6.62,
       "weight": 0.1,
-      "return_pct": -0.6,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": -0.3,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "BAYN",
       "name": "Bayer AG",
       "entry_date": "2026-11-02",
       "entry_price": 50.02,
-      "current_price": 54.6,
+      "current_price": 55.44,
       "weight": 0.1,
-      "return_pct": 9.16,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": 10.84,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "OHB",
       "name": "OHB SE",
       "entry_date": "2026-11-02",
       "entry_price": 217.0,
-      "current_price": 215.0,
+      "current_price": 214.0,
       "weight": 0.1,
-      "return_pct": -0.92,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": -1.38,
+      "entry_price_split_checked": "2026-12-23"
     },
     {
       "ticker": "MLP",
       "name": "MLP SE",
       "entry_date": "2026-12-10",
       "entry_price": 11.06,
-      "current_price": 11.6,
+      "current_price": 11.5,
       "weight": 0.1,
-      "return_pct": 4.88,
-      "entry_price_split_checked": "2026-12-22"
+      "return_pct": 3.98,
+      "entry_price_split_checked": "2026-12-23"
     }
   ],
   "monthly_breakdown": [
@@ -482,7 +482,7 @@
         "OHB": 0.1,
         "MLP": 0.1
       },
-      "return_pct": 3.47,
+      "return_pct": 2.88,
       "config_version": "v3-2026-08-26-de-only"
     }
   ],
