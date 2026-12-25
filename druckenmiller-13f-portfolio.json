@@ -1,7 +1,7 @@
 {
  "last_rebalance": "2026-11-17",
- "updated": "2026-12-24",
- "ytd_2026": 7.41,
+ "updated": "2026-12-25",
+ "ytd_2026": 7.91,
  "report_date": "2026-09-30",
  "filing_date": "2026-11-16",
  "next_filing": "2027-01-14",
@@ -12,80 +12,80 @@
    "name": "Natera Inc",
    "entry_date": "2026-11-17",
    "entry_price": 288.48,
-   "current_price": 313.49,
+   "current_price": 313.89,
    "weight": 0.46,
-   "return_pct": 8.67,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 8.81,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "STX",
    "name": "Seagate Technology Hldngs Pl",
    "entry_date": "2026-11-17",
    "entry_price": 499.0,
-   "current_price": 606.11,
+   "current_price": 601.03,
    "weight": 0.111,
-   "return_pct": 21.46,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 20.45,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon Com Inc",
    "entry_date": "2026-11-17",
    "entry_price": 257.75,
-   "current_price": 273.24,
+   "current_price": 274.21,
    "weight": 0.0678,
-   "return_pct": 6.01,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 6.39,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "FOXA",
    "name": "Fox Corp",
    "entry_date": "2026-11-17",
    "entry_price": 67.95,
-   "current_price": 72.78,
+   "current_price": 74.13,
    "weight": 0.0672,
-   "return_pct": 7.11,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 9.09,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "YPF",
    "name": "Ypf Sociedad Anonima",
    "entry_date": "2026-11-17",
    "entry_price": 35.64,
-   "current_price": 37.59,
+   "current_price": 37.77,
    "weight": 0.0625,
-   "return_pct": 5.47,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 5.98,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "U",
    "name": "Unity Software Inc",
    "entry_date": "2026-11-17",
    "entry_price": 51.88,
-   "current_price": 51.38,
+   "current_price": 53.49,
    "weight": 0.057,
-   "return_pct": -0.96,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 3.1,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "SE",
    "name": "Sea Ltd",
    "entry_date": "2026-11-17",
    "entry_price": 71.63,
-   "current_price": 76.22,
+   "current_price": 76.81,
    "weight": 0.0546,
-   "return_pct": 6.41,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 7.23,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "EWZ",
    "name": "Ishares Inc",
    "entry_date": "2026-11-17",
    "entry_price": 30.92,
-   "current_price": 30.23,
+   "current_price": 30.32,
    "weight": 0.0443,
-   "return_pct": -2.23,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": -1.94,
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "INSM",
@@ -95,17 +95,17 @@
    "current_price": 169.85,
    "weight": 0.0439,
    "return_pct": 38.22,
-   "entry_price_split_checked": "2026-12-24"
+   "entry_price_split_checked": "2026-12-25"
   },
   {
    "ticker": "RVMD",
    "name": "Revolution Medicines Inc",
    "entry_date": "2026-11-17",
    "entry_price": 166.87,
-   "current_price": 183.29,
+   "current_price": 184.72,
    "weight": 0.0315,
-   "return_pct": 9.84,
-   "entry_price_split_checked": "2026-12-24"
+   "return_pct": 10.7,
+   "entry_price_split_checked": "2026-12-25"
   }
  ],
  "monthly_breakdown": [
@@ -238,7 +238,7 @@
     "U",
     "YPF"
    ],
-   "return_pct": 1.99
+   "return_pct": 2.46
   }
  ],
  "is_live": true,
