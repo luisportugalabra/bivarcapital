@@ -1,6 +1,6 @@
 {
  "last_rebalance": "2026-11-17",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "ytd_2026": 7.91,
  "report_date": "2026-09-30",
  "filing_date": "2026-11-16",
@@ -15,7 +15,7 @@
    "current_price": 313.89,
    "weight": 0.46,
    "return_pct": 8.81,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "STX",
@@ -25,7 +25,7 @@
    "current_price": 601.03,
    "weight": 0.111,
    "return_pct": 20.45,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "AMZN",
@@ -35,7 +35,7 @@
    "current_price": 274.21,
    "weight": 0.0678,
    "return_pct": 6.39,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "FOXA",
@@ -45,7 +45,7 @@
    "current_price": 74.13,
    "weight": 0.0672,
    "return_pct": 9.09,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "YPF",
@@ -55,7 +55,7 @@
    "current_price": 37.77,
    "weight": 0.0625,
    "return_pct": 5.98,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "U",
@@ -65,7 +65,7 @@
    "current_price": 53.49,
    "weight": 0.057,
    "return_pct": 3.1,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "SE",
@@ -75,7 +75,7 @@
    "current_price": 76.81,
    "weight": 0.0546,
    "return_pct": 7.23,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "EWZ",
@@ -85,7 +85,7 @@
    "current_price": 30.32,
    "weight": 0.0443,
    "return_pct": -1.94,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "INSM",
@@ -95,7 +95,7 @@
    "current_price": 169.85,
    "weight": 0.0439,
    "return_pct": 38.22,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   },
   {
    "ticker": "RVMD",
@@ -105,7 +105,7 @@
    "current_price": 184.72,
    "weight": 0.0315,
    "return_pct": 10.7,
-   "entry_price_split_checked": "2026-12-25"
+   "entry_price_split_checked": "2026-12-26"
   }
  ],
  "monthly_breakdown": [

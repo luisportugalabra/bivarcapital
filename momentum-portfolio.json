@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-25 02:56 UTC",
+  "updated": "2026-12-26 02:49 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -10,7 +10,7 @@
       "entry_price": 246.83,
       "current_price": 245.93,
       "return_pct": -0.36,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "OKTA",
@@ -20,7 +20,7 @@
       "entry_price": 184.87,
       "current_price": 230.47,
       "return_pct": 24.67,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "CRL",
@@ -30,7 +30,7 @@
       "entry_price": 327.65,
       "current_price": 360.28,
       "return_pct": 9.96,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "TGTX",
@@ -40,7 +40,7 @@
       "entry_price": 67.52,
       "current_price": 65.91,
       "return_pct": -2.38,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "SNDK",
@@ -50,7 +50,7 @@
       "entry_price": 34.41,
       "current_price": 87.46,
       "return_pct": 154.17,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "PANW",
@@ -60,7 +60,7 @@
       "entry_price": 439.12,
       "current_price": 500.95,
       "return_pct": 14.08,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     },
     {
       "ticker": "MU",
@@ -70,7 +70,7 @@
       "entry_price": 542.13,
       "current_price": 760.19,
       "return_pct": 40.22,
-      "entry_price_split_checked": "2026-12-25"
+      "entry_price_split_checked": "2026-12-26"
     }
   ],
   "pending_signal": null,
@@ -256,7 +256,7 @@
       "month": "Dec 2026 (MTD)",
       "is_current": true,
       "start": "2026-12-10",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "tickers": [
         "SN",
         "OKTA",
