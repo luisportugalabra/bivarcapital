@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-30 03:19 UTC",
+  "updated": "2026-12-31 03:30 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -8,9 +8,9 @@
       "sector": "Consumer Durables",
       "entry_date": "2026-12-10",
       "entry_price": 246.83,
-      "current_price": 247.06,
-      "return_pct": 0.09,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 244.33,
+      "return_pct": -1.01,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "OKTA",
@@ -18,9 +18,9 @@
       "sector": "Technology Services",
       "entry_date": "2026-11-02",
       "entry_price": 184.87,
-      "current_price": 242.5,
-      "return_pct": 31.17,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 254.05,
+      "return_pct": 37.42,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "CRL",
@@ -28,9 +28,9 @@
       "sector": "Commercial Services",
       "entry_date": "2026-12-10",
       "entry_price": 327.65,
-      "current_price": 361.58,
-      "return_pct": 10.36,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 360.53,
+      "return_pct": 10.04,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "TGTX",
@@ -38,9 +38,9 @@
       "sector": "Health Technology",
       "entry_date": "2026-12-10",
       "entry_price": 67.52,
-      "current_price": 64.67,
-      "return_pct": -4.22,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 63.83,
+      "return_pct": -5.47,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "SNDK",
@@ -48,9 +48,9 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-01-02",
       "entry_price": 34.41,
-      "current_price": 86.52,
-      "return_pct": 151.44,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 85.55,
+      "return_pct": 148.62,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "PANW",
@@ -58,9 +58,9 @@
       "sector": "Technology Services",
       "entry_date": "2026-12-10",
       "entry_price": 439.12,
-      "current_price": 507.71,
-      "return_pct": 15.62,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 522.92,
+      "return_pct": 19.08,
+      "entry_price_split_checked": "2026-12-31"
     },
     {
       "ticker": "MU",
@@ -68,13 +68,13 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-05-01",
       "entry_price": 542.13,
-      "current_price": 712.35,
-      "return_pct": 31.4,
-      "entry_price_split_checked": "2026-12-30"
+      "current_price": 698.22,
+      "return_pct": 28.79,
+      "entry_price_split_checked": "2026-12-31"
     }
   ],
   "pending_signal": null,
-  "ytd_2026": 111.16,
+  "ytd_2026": 112.17,
   "monthly_breakdown": [
     {
       "month": "Jan 2026",
@@ -253,10 +253,10 @@
       "return_pct": -15.08
     },
     {
-      "month": "Dec 2026 (MTD)",
-      "is_current": true,
+      "month": "Dec 2026",
+      "is_current": false,
       "start": "2026-12-10",
-      "end": "2026-12-30",
+      "end": "2026-12-31",
       "tickers": [
         "SN",
         "OKTA",
@@ -266,7 +266,7 @@
         "PANW",
         "MU"
       ],
-      "return_pct": 6.72
+      "return_pct": 7.23
     }
   ]
 }
