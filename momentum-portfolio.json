@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-31 03:30 UTC",
+  "updated": "2027-01-01 03:38 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -8,9 +8,9 @@
       "sector": "Consumer Durables",
       "entry_date": "2026-12-10",
       "entry_price": 246.83,
-      "current_price": 244.33,
-      "return_pct": -1.01,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 239.71,
+      "return_pct": -2.88,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "OKTA",
@@ -18,9 +18,9 @@
       "sector": "Technology Services",
       "entry_date": "2026-11-02",
       "entry_price": 184.87,
-      "current_price": 254.05,
-      "return_pct": 37.42,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 248.97,
+      "return_pct": 34.67,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "CRL",
@@ -28,9 +28,9 @@
       "sector": "Commercial Services",
       "entry_date": "2026-12-10",
       "entry_price": 327.65,
-      "current_price": 360.53,
-      "return_pct": 10.04,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 358.59,
+      "return_pct": 9.44,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "TGTX",
@@ -38,9 +38,9 @@
       "sector": "Health Technology",
       "entry_date": "2026-12-10",
       "entry_price": 67.52,
-      "current_price": 63.83,
-      "return_pct": -5.47,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 65.01,
+      "return_pct": -3.72,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "SNDK",
@@ -48,9 +48,9 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-01-02",
       "entry_price": 34.41,
-      "current_price": 85.55,
-      "return_pct": 148.62,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 83.77,
+      "return_pct": 143.45,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "PANW",
@@ -58,9 +58,9 @@
       "sector": "Technology Services",
       "entry_date": "2026-12-10",
       "entry_price": 439.12,
-      "current_price": 522.92,
-      "return_pct": 19.08,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 514.17,
+      "return_pct": 17.09,
+      "entry_price_split_checked": "2027-01-01"
     },
     {
       "ticker": "MU",
@@ -68,13 +68,62 @@
       "sector": "Electronic Technology",
       "entry_date": "2026-05-01",
       "entry_price": 542.13,
-      "current_price": 698.22,
-      "return_pct": 28.79,
-      "entry_price_split_checked": "2026-12-31"
+      "current_price": 680.03,
+      "return_pct": 25.44,
+      "entry_price_split_checked": "2027-01-01"
     }
   ],
-  "pending_signal": null,
-  "ytd_2026": 112.17,
+  "pending_signal": {
+    "for_month": "2027-01",
+    "computed_date": "2026-12-31",
+    "execute_on": "2027-01-04",
+    "regime_ok": false,
+    "picks": [
+      {
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "sector": "Technology Services",
+        "price": 248.97
+      },
+      {
+        "ticker": "HNGE",
+        "name": "Hinge Health, Inc.",
+        "sector": "Technology Services",
+        "price": 130.89
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks, Inc.",
+        "sector": "Technology Services",
+        "price": 514.17
+      },
+      {
+        "ticker": "FRO",
+        "name": "Frontline Plc",
+        "sector": "Transportation",
+        "price": 54.87
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet, Inc.",
+        "sector": "Technology Services",
+        "price": 213.67
+      },
+      {
+        "ticker": "P",
+        "name": "Everpure, Inc.",
+        "sector": "Electronic Technology",
+        "price": 136.02
+      },
+      {
+        "ticker": "MPC",
+        "name": "Marathon Petroleum Corporation",
+        "sector": "Energy Minerals",
+        "price": 379.12
+      }
+    ]
+  },
+  "ytd_2026": 109.36,
   "monthly_breakdown": [
     {
       "month": "Jan 2026",
@@ -266,7 +315,7 @@
         "PANW",
         "MU"
       ],
-      "return_pct": 7.23
+      "return_pct": 5.81
     }
   ]
 }

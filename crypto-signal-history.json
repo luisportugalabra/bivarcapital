@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 03:30 UTC",
+ "updated": "2027-01-01 03:38 UTC",
  "btc": {
   "yearly": [
    {
@@ -51,72 +51,16 @@
     "year": 2025,
     "return_pct": 5.96,
     "bh_pct": -6.29
+   },
+   {
+    "year": 2026,
+    "return_pct": 13.93,
+    "bh_pct": -43.71
    }
   ],
-  "monthly_current_year": [
-   {
-    "month": "Jan 2026",
-    "return_pct": 0.0,
-    "bh_pct": -10.07
-   },
-   {
-    "month": "Feb 2026",
-    "return_pct": 0.0,
-    "bh_pct": -14.91
-   },
-   {
-    "month": "Mar 2026",
-    "return_pct": 0.0,
-    "bh_pct": 1.87
-   },
-   {
-    "month": "Apr 2026",
-    "return_pct": 0.0,
-    "bh_pct": 11.85
-   },
-   {
-    "month": "May 2026",
-    "return_pct": 0.45,
-    "bh_pct": -3.54
-   },
-   {
-    "month": "Jun 2026",
-    "return_pct": 0.0,
-    "bh_pct": -20.48
-   },
-   {
-    "month": "Jul 2026",
-    "return_pct": 0.0,
-    "bh_pct": 7.43
-   },
-   {
-    "month": "Aug 2026",
-    "return_pct": 13.38,
-    "bh_pct": 24.9
-   },
-   {
-    "month": "Sep 2026",
-    "return_pct": -2.58,
-    "bh_pct": 6.42
-   },
-   {
-    "month": "Oct 2026",
-    "return_pct": 2.7,
-    "bh_pct": -7.39
-   },
-   {
-    "month": "Nov 2026",
-    "return_pct": 0.0,
-    "bh_pct": -23.02
-   },
-   {
-    "month": "Dec 2026",
-    "return_pct": 0.0,
-    "bh_pct": -16.33
-   }
-  ],
-  "ytd_2026": 13.93,
-  "ytd_2026_bh": -43.04
+  "monthly_current_year": [],
+  "ytd_2026": 0.0,
+  "ytd_2026_bh": 0.0
  },
  "eth": {
   "yearly": [
@@ -169,71 +113,15 @@
     "year": 2025,
     "return_pct": 55.4,
     "bh_pct": -10.93
+   },
+   {
+    "year": 2026,
+    "return_pct": 23.95,
+    "bh_pct": -46.24
    }
   ],
-  "monthly_current_year": [
-   {
-    "month": "Jan 2026",
-    "return_pct": 1.95,
-    "bh_pct": -17.65
-   },
-   {
-    "month": "Feb 2026",
-    "return_pct": 0.0,
-    "bh_pct": -19.67
-   },
-   {
-    "month": "Mar 2026",
-    "return_pct": -7.14,
-    "bh_pct": 7.03
-   },
-   {
-    "month": "Apr 2026",
-    "return_pct": 1.71,
-    "bh_pct": 7.38
-   },
-   {
-    "month": "May 2026",
-    "return_pct": -1.69,
-    "bh_pct": -11.21
-   },
-   {
-    "month": "Jun 2026",
-    "return_pct": 0.0,
-    "bh_pct": -21.74
-   },
-   {
-    "month": "Jul 2026",
-    "return_pct": 5.02,
-    "bh_pct": 18.69
-   },
-   {
-    "month": "Aug 2026",
-    "return_pct": 28.46,
-    "bh_pct": 32.49
-   },
-   {
-    "month": "Sep 2026",
-    "return_pct": -2.75,
-    "bh_pct": 8.92
-   },
-   {
-    "month": "Oct 2026",
-    "return_pct": 1.0,
-    "bh_pct": -16.16
-   },
-   {
-    "month": "Nov 2026",
-    "return_pct": 0.0,
-    "bh_pct": -26.09
-   },
-   {
-    "month": "Dec 2026",
-    "return_pct": -1.65,
-    "bh_pct": -4.59
-   }
-  ],
-  "ytd_2026": 23.37,
-  "ytd_2026_bh": -46.49
+  "monthly_current_year": [],
+  "ytd_2026": 0.0,
+  "ytd_2026_bh": 0.0
  }
 }

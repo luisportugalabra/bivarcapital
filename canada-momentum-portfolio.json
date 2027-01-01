@@ -1,11 +1,11 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "ytd_2026": -5.47,
   "regime": "defensive",
   "currency": "CAD",
-  "tsx": 35318.9,
-  "tsx_ma75": 35423.3,
+  "tsx": 35173.1,
+  "tsx_ma75": 35416.3,
   "holdings": [],
   "monthly_breakdown": [
     {
@@ -797,7 +797,13 @@
     "2025": 27.37,
     "2026": 13.34
   },
-  "pending_signal": null,
+  "pending_signal": {
+    "for_month": "2027-01",
+    "computed_date": "2026-12-31",
+    "execute_on": "2027-01-04",
+    "regime": "defensive",
+    "picks": []
+  },
   "config_version": "v3-netincome-2026-08-21",
   "is_live": true,
   "not_live_reason": null
