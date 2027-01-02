@@ -1,6 +1,6 @@
 {
   "last_rebalance": "2026-12-10",
-  "updated": "2027-01-01 03:38 UTC",
+  "updated": "2027-01-02 03:12 UTC",
   "holdings": [
     {
       "ticker": "SN",
@@ -10,7 +10,7 @@
       "entry_price": 246.83,
       "current_price": 239.71,
       "return_pct": -2.88,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "OKTA",
@@ -20,7 +20,7 @@
       "entry_price": 184.87,
       "current_price": 248.97,
       "return_pct": 34.67,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "CRL",
@@ -30,7 +30,7 @@
       "entry_price": 327.65,
       "current_price": 358.59,
       "return_pct": 9.44,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "TGTX",
@@ -40,7 +40,7 @@
       "entry_price": 67.52,
       "current_price": 65.01,
       "return_pct": -3.72,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "SNDK",
@@ -50,7 +50,7 @@
       "entry_price": 34.41,
       "current_price": 83.77,
       "return_pct": 143.45,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "PANW",
@@ -60,7 +60,7 @@
       "entry_price": 439.12,
       "current_price": 514.17,
       "return_pct": 17.09,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     },
     {
       "ticker": "MU",
@@ -70,7 +70,7 @@
       "entry_price": 542.13,
       "current_price": 680.03,
       "return_pct": 25.44,
-      "entry_price_split_checked": "2027-01-01"
+      "entry_price_split_checked": "2027-01-02"
     }
   ],
   "pending_signal": {

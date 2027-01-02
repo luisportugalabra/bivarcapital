@@ -4,7 +4,7 @@
   "tsx": 35173.1,
   "tsx_ma75": 35416.3,
   "pct_above_ma": -0.7,
-  "total_eligible": 349,
+  "total_eligible": 350,
   "portfolio": [],
   "top20": [
     {
@@ -13,7 +13,7 @@
       "name": "BlackBerry Limited",
       "ret_12m": 300.0,
       "net_income_ttm_m": 119.4,
-      "mcap_b": 12.2,
+      "mcap_b": 12.124,
       "weight": null,
       "selected": false
     },
@@ -23,7 +23,7 @@
       "name": "Firan Technology Group Corporation",
       "ret_12m": 233.11,
       "net_income_ttm_m": 22.2,
-      "mcap_b": 0.992,
+      "mcap_b": 0.988,
       "weight": null,
       "selected": false
     },
@@ -33,7 +33,7 @@
       "name": "Bird Construction Inc.",
       "ret_12m": 197.9,
       "net_income_ttm_m": 78.8,
-      "mcap_b": 5.078,
+      "mcap_b": 5.018,
       "weight": null,
       "selected": false
     },
@@ -43,7 +43,7 @@
       "name": "ADF Group Inc.",
       "ret_12m": 160.96,
       "net_income_ttm_m": 30.6,
-      "mcap_b": 0.704,
+      "mcap_b": 0.683,
       "weight": null,
       "selected": false
     },
@@ -53,7 +53,7 @@
       "name": "Total Energy Services Inc.",
       "ret_12m": 152.03,
       "net_income_ttm_m": 96.0,
-      "mcap_b": 1.388,
+      "mcap_b": 1.396,
       "weight": null,
       "selected": false
     },
@@ -63,7 +63,7 @@
       "name": "Fennec Pharmaceuticals Inc.",
       "ret_12m": 145.87,
       "net_income_ttm_m": 2.4,
-      "mcap_b": 0.904,
+      "mcap_b": 0.906,
       "weight": null,
       "selected": false
     },
@@ -73,7 +73,7 @@
       "name": "Hammond Manufacturing Co. Ltd. Class A",
       "ret_12m": 144.27,
       "net_income_ttm_m": 22.8,
-      "mcap_b": 0.308,
+      "mcap_b": 0.309,
       "weight": null,
       "selected": false
     },
@@ -83,7 +83,7 @@
       "name": "Liberty Gold Corp",
       "ret_12m": 138.82,
       "net_income_ttm_m": 23.7,
-      "mcap_b": 1.112,
+      "mcap_b": 1.123,
       "weight": null,
       "selected": false
     },
@@ -93,7 +93,7 @@
       "name": "Mattr Corp",
       "ret_12m": 134.22,
       "net_income_ttm_m": 42.7,
-      "mcap_b": 1.142,
+      "mcap_b": 1.133,
       "weight": null,
       "selected": false
     },
@@ -103,7 +103,7 @@
       "name": "Knight Therapeutics, Inc.",
       "ret_12m": 112.02,
       "net_income_ttm_m": 16.0,
-      "mcap_b": 1.226,
+      "mcap_b": 1.248,
       "weight": null,
       "selected": false
     },
@@ -113,7 +113,7 @@
       "name": "Spartan Delta Corp",
       "ret_12m": 108.89,
       "net_income_ttm_m": 69.2,
-      "mcap_b": 3.095,
+      "mcap_b": 3.141,
       "weight": null,
       "selected": false
     },
@@ -123,7 +123,7 @@
       "name": "Magellan Aerospace Corporation",
       "ret_12m": 107.64,
       "net_income_ttm_m": 66.9,
-      "mcap_b": 2.181,
+      "mcap_b": 2.156,
       "weight": null,
       "selected": false
     },
@@ -133,7 +133,7 @@
       "name": "5N Plus Inc.",
       "ret_12m": 102.18,
       "net_income_ttm_m": 79.5,
-      "mcap_b": 3.234,
+      "mcap_b": 3.257,
       "weight": null,
       "selected": false
     },
@@ -143,7 +143,7 @@
       "name": "Auxly Cannabis Group Inc.",
       "ret_12m": 97.45,
       "net_income_ttm_m": 25.7,
-      "mcap_b": 0.393,
+      "mcap_b": 0.396,
       "weight": null,
       "selected": false
     },
@@ -153,7 +153,7 @@
       "name": "TECSYS Inc.",
       "ret_12m": 95.03,
       "net_income_ttm_m": 8.2,
-      "mcap_b": 0.858,
+      "mcap_b": 0.861,
       "weight": null,
       "selected": false
     },
@@ -163,7 +163,7 @@
       "name": "Neo Performance Materials, Inc.",
       "ret_12m": 93.37,
       "net_income_ttm_m": 13.3,
-      "mcap_b": 1.371,
+      "mcap_b": 1.404,
       "weight": null,
       "selected": false
     },
@@ -173,7 +173,7 @@
       "name": "Algoma Central Corporation",
       "ret_12m": 89.38,
       "net_income_ttm_m": 186.0,
-      "mcap_b": 1.465,
+      "mcap_b": 1.454,
       "weight": null,
       "selected": false
     },
@@ -183,7 +183,7 @@
       "name": "Docebo, Inc.",
       "ret_12m": 85.24,
       "net_income_ttm_m": 51.5,
-      "mcap_b": 1.431,
+      "mcap_b": 1.412,
       "weight": null,
       "selected": false
     },
@@ -203,7 +203,7 @@
       "name": "Tenaz Energy Corp",
       "ret_12m": 80.78,
       "net_income_ttm_m": 11.2,
-      "mcap_b": 1.521,
+      "mcap_b": 1.564,
       "weight": null,
       "selected": false
     }
@@ -214,7 +214,7 @@
       "ticker": "TLO",
       "name": "Talon Metals Corp.",
       "ret_12m": 925.0,
-      "mcap_b": 0.925,
+      "mcap_b": 1.005,
       "selected": true
     },
     {
@@ -222,7 +222,7 @@
       "ticker": "BB",
       "name": "BlackBerry Limited",
       "ret_12m": 300.77,
-      "mcap_b": 12.2,
+      "mcap_b": 12.124,
       "selected": true
     },
     {
@@ -230,7 +230,7 @@
       "ticker": "FTG",
       "name": "Firan Technology Group Corporation",
       "ret_12m": 239.74,
-      "mcap_b": 0.992,
+      "mcap_b": 0.988,
       "selected": true
     },
     {
@@ -238,7 +238,7 @@
       "ticker": "BDT",
       "name": "Bird Construction Inc.",
       "ret_12m": 203.03,
-      "mcap_b": 5.078,
+      "mcap_b": 5.018,
       "selected": true
     },
     {
@@ -246,7 +246,7 @@
       "ticker": "TOT",
       "name": "Total Energy Services Inc.",
       "ret_12m": 162.64,
-      "mcap_b": 1.388,
+      "mcap_b": 1.396,
       "selected": true
     },
     {
@@ -254,7 +254,7 @@
       "ticker": "DRX",
       "name": "ADF Group Inc.",
       "ret_12m": 160.75,
-      "mcap_b": 0.704,
+      "mcap_b": 0.683,
       "selected": true
     },
     {
@@ -262,7 +262,7 @@
       "ticker": "LGD",
       "name": "Liberty Gold Corp",
       "ret_12m": 144.58,
-      "mcap_b": 1.112,
+      "mcap_b": 1.123,
       "selected": true
     },
     {
@@ -270,7 +270,7 @@
       "ticker": "HMM.A",
       "name": "Hammond Manufacturing Co. Ltd. Class A",
       "ret_12m": 144.2,
-      "mcap_b": 0.308,
+      "mcap_b": 0.309,
       "selected": true
     },
     {
@@ -278,7 +278,7 @@
       "ticker": "FRX",
       "name": "Fennec Pharmaceuticals Inc.",
       "ret_12m": 141.7,
-      "mcap_b": 0.904,
+      "mcap_b": 0.906,
       "selected": true
     },
     {
@@ -286,7 +286,7 @@
       "ticker": "MATR",
       "name": "Mattr Corp",
       "ret_12m": 131.58,
-      "mcap_b": 1.142,
+      "mcap_b": 1.133,
       "selected": true
     },
     {
@@ -294,7 +294,7 @@
       "ticker": "SDE",
       "name": "Spartan Delta Corp",
       "ret_12m": 110.62,
-      "mcap_b": 3.095,
+      "mcap_b": 3.141,
       "selected": false
     },
     {
@@ -302,7 +302,7 @@
       "ticker": "GUD",
       "name": "Knight Therapeutics, Inc.",
       "ret_12m": 109.92,
-      "mcap_b": 1.226,
+      "mcap_b": 1.248,
       "selected": false
     },
     {
@@ -310,7 +310,7 @@
       "ticker": "MAL",
       "name": "Magellan Aerospace Corporation",
       "ret_12m": 105.3,
-      "mcap_b": 2.181,
+      "mcap_b": 2.156,
       "selected": false
     },
     {
@@ -318,7 +318,7 @@
       "ticker": "VNP",
       "name": "5N Plus Inc.",
       "ret_12m": 104.35,
-      "mcap_b": 3.234,
+      "mcap_b": 3.257,
       "selected": false
     },
     {
@@ -326,7 +326,7 @@
       "ticker": "ALC",
       "name": "Algoma Central Corporation",
       "ret_12m": 103.53,
-      "mcap_b": 1.465,
+      "mcap_b": 1.454,
       "selected": false
     },
     {
@@ -334,7 +334,7 @@
       "ticker": "DCBO",
       "name": "Docebo, Inc.",
       "ret_12m": 101.47,
-      "mcap_b": 1.431,
+      "mcap_b": 1.412,
       "selected": false
     },
     {
@@ -342,7 +342,7 @@
       "ticker": "NEO",
       "name": "Neo Performance Materials, Inc.",
       "ret_12m": 97.65,
-      "mcap_b": 1.371,
+      "mcap_b": 1.404,
       "selected": false
     },
     {
@@ -350,7 +350,7 @@
       "ticker": "TCS",
       "name": "TECSYS Inc.",
       "ret_12m": 96.67,
-      "mcap_b": 0.858,
+      "mcap_b": 0.861,
       "selected": false
     },
     {
@@ -358,7 +358,7 @@
       "ticker": "XLY",
       "name": "Auxly Cannabis Group Inc.",
       "ret_12m": 90.64,
-      "mcap_b": 0.393,
+      "mcap_b": 0.396,
       "selected": false
     },
     {

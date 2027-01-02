@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 03:38 UTC",
+ "updated": "2027-01-02 03:12 UTC",
  "btc": {
   "yearly": [
    {
@@ -58,9 +58,15 @@
     "bh_pct": -43.71
    }
   ],
-  "monthly_current_year": [],
+  "monthly_current_year": [
+   {
+    "month": "Jan 2027",
+    "return_pct": 0.0,
+    "bh_pct": -4.06
+   }
+  ],
   "ytd_2026": 0.0,
-  "ytd_2026_bh": 0.0
+  "ytd_2026_bh": -4.06
  },
  "eth": {
   "yearly": [
@@ -120,8 +126,14 @@
     "bh_pct": -46.24
    }
   ],
-  "monthly_current_year": [],
-  "ytd_2026": 0.0,
-  "ytd_2026_bh": 0.0
+  "monthly_current_year": [
+   {
+    "month": "Jan 2027",
+    "return_pct": -3.03,
+    "bh_pct": -3.03
+   }
+  ],
+  "ytd_2026": -3.03,
+  "ytd_2026_bh": -3.03
  }
 }

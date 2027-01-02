@@ -1,6 +1,6 @@
 {
  "last_rebalance": "2026-11-17",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ytd_2026": 6.37,
  "report_date": "2026-09-30",
  "filing_date": "2026-11-16",
@@ -15,7 +15,7 @@
    "current_price": 307.75,
    "weight": 0.46,
    "return_pct": 6.68,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "STX",
@@ -25,7 +25,7 @@
    "current_price": 599.93,
    "weight": 0.111,
    "return_pct": 20.23,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "AMZN",
@@ -35,7 +35,7 @@
    "current_price": 270.02,
    "weight": 0.0678,
    "return_pct": 4.76,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "FOXA",
@@ -45,7 +45,7 @@
    "current_price": 73.55,
    "weight": 0.0672,
    "return_pct": 8.24,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "YPF",
@@ -55,7 +55,7 @@
    "current_price": 38.41,
    "weight": 0.0625,
    "return_pct": 7.77,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "U",
@@ -65,7 +65,7 @@
    "current_price": 52.75,
    "weight": 0.057,
    "return_pct": 1.68,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "SE",
@@ -75,7 +75,7 @@
    "current_price": 74.67,
    "weight": 0.0546,
    "return_pct": 4.24,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "EWZ",
@@ -85,7 +85,7 @@
    "current_price": 29.91,
    "weight": 0.0443,
    "return_pct": -3.27,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "INSM",
@@ -95,7 +95,7 @@
    "current_price": 170.26,
    "weight": 0.0439,
    "return_pct": 38.56,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   },
   {
    "ticker": "RVMD",
@@ -105,7 +105,7 @@
    "current_price": 172.34,
    "weight": 0.0315,
    "return_pct": 3.28,
-   "entry_price_split_checked": "2027-01-01"
+   "entry_price_split_checked": "2027-01-02"
   }
  ],
  "monthly_breakdown": [

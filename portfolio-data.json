@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 03:38 UTC",
+  "updated": "2027-01-02 03:12 UTC",
   "strategies": {
     "discretionary": {
       "positions": [
@@ -41,8 +41,8 @@
         {
           "ticker": "CLNX",
           "qty": 1869.0,
-          "price": 28.66,
-          "mkt_value": 53563.41,
+          "price": 28.64,
+          "mkt_value": 53523.87,
           "weight": 5.3
         },
         {
@@ -76,8 +76,8 @@
         {
           "ticker": "PRX",
           "qty": 910.0,
-          "price": 35.93,
-          "mkt_value": 32695.47,
+          "price": 35.9,
+          "mkt_value": 32671.34,
           "weight": 3.2
         },
         {
@@ -139,8 +139,8 @@
         {
           "ticker": "WISE",
           "qty": 1000.0,
-          "price": 12.1,
-          "mkt_value": 12101.94,
+          "price": 12.11,
+          "mkt_value": 12111.61,
           "weight": 1.2
         },
         {
@@ -172,7 +172,7 @@
           "weight": 0.9
         }
       ],
-      "total_value": 1007445.8,
+      "total_value": 1007391.8,
       "n_positions": 24,
       "ytd_2026": 7.0
     },
@@ -421,6 +421,10 @@
   },
   "activity": [
     {
+      "date": "Jan 2",
+      "text": "Prices updated from market close"
+    },
+    {
       "date": "Jan 1",
       "text": "Prices updated from market close"
     },
@@ -434,10 +438,6 @@
     },
     {
       "date": "Dec 29",
-      "text": "Prices updated from market close"
-    },
-    {
-      "date": "Dec 27",
       "text": "Prices updated from market close"
     }
   ]

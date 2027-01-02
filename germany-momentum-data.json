@@ -21,8 +21,8 @@
       "ticker": "VAD",
       "name": "VANEA AG",
       "ret_12m": 264.0,
-      "mcap_b": 0.283,
-      "adv_eur": 84546,
+      "mcap_b": 0.316,
+      "adv_eur": 84552,
       "weight": 0.1,
       "selected": true
     },
@@ -92,7 +92,7 @@
       "name": "AIXTRON SE",
       "ret_12m": 80.84,
       "mcap_b": 3.475,
-      "adv_eur": 24744962,
+      "adv_eur": 24746619,
       "weight": 0.1,
       "selected": true
     },
@@ -123,8 +123,8 @@
       "ticker": "VAD",
       "name": "VANEA AG",
       "ret_12m": 264.0,
-      "mcap_b": 0.283,
-      "adv_eur": 84546,
+      "mcap_b": 0.316,
+      "adv_eur": 84552,
       "weight": 0.1,
       "selected": true
     },
@@ -194,7 +194,7 @@
       "name": "AIXTRON SE",
       "ret_12m": 80.84,
       "mcap_b": 3.475,
-      "adv_eur": 24744962,
+      "adv_eur": 24746619,
       "weight": 0.1,
       "selected": true
     },
